@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Duel CPNS</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  color-scheme:light;
+  --bg:#EDF0F5; --surface:#FFFFFF; --ink:#101A2E; --muted:#5B667D; --line:#D3D9E4;
+  --me:#1F4FD8; --on-me:#FFFFFF; --me-soft:#E3EAFB;
+  --opp:#C8102E; --opp-soft:#FBE4E8;
+  --ok:#14804A; --ok-soft:#DDF3E7; --warn:#B7791F; --bad:#C8102E; --bad-soft:#FBE4E8;
+  --f-display:'Archivo',system-ui,sans-serif; --f-body:'IBM Plex Sans',system-ui,sans-serif; --f-mono:'IBM Plex Mono',ui-monospace,monospace;
+}
+@media (prefers-color-scheme: dark){:root{
+  color-scheme:dark;
+  --bg:#0C1322; --surface:#141E33; --ink:#E8ECF5; --muted:#9AA5BD; --line:#26324D;
+  --me:#6D93FF; --on-me:#0C1322; --me-soft:#1B2A52;
+  --opp:#FF6B80; --opp-soft:#3A1A26;
+  --ok:#4CC38A; --ok-soft:#14352A; --warn:#E3B04B; --bad:#FF6B80; --bad-soft:#3A1A26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-body);
+  padding-block:20px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+.brand{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.brand h1{margin:0;font:800 26px/1 var(--f-display);letter-spacing:.04em;text-transform:uppercase}
+.brand span{font:500 12px var(--f-mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:14px;min-width:0}
+h2{margin:0;font:700 20px/1.2 var(--f-display);text-wrap:balance}
+p{margin:0}
+.muted{color:var(--muted);font-size:14px}
+label{font:600 13px var(--f-body);letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+input{width:100%;min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:500 17px var(--f-body);padding:0 14px}
+input.codein{font:600 20px var(--f-mono);letter-spacing:.2em;text-transform:uppercase}
+input:focus-visible,.btn:focus-visible,.opt:focus-visible{outline:3px solid var(--me);outline-offset:2px}
+.btn{min-height:48px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font:600 16px var(--f-body);padding:0 18px;cursor:pointer}
+.btn.primary{background:var(--me);border-color:var(--me);color:var(--on-me)}
+.btn:disabled{opacity:.55;cursor:default}
+.row{display:flex;gap:10px;align-items:stretch}
+.row>*{min-width:0}
+.row input{flex:1}
+.sep{display:flex;align-items:center;gap:12px;color:var(--muted);font-size:13px}
+.sep::before,.sep::after{content:"";height:1px;background:var(--line);flex:1}
+.note{border:1px solid var(--line);border-left:4px solid var(--warn);background:var(--bg);border-radius:8px;padding:10px 12px;font-size:14px;overflow-wrap:anywhere}
+.err{border-left-color:var(--bad);color:var(--bad)}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tag{font:600 12px var(--f-mono);letter-spacing:.06em;border:1px solid var(--line);border-radius:6px;padding:3px 8px;color:var(--muted)}
+.code{font:600 40px/1 var(--f-mono);letter-spacing:.18em;text-align:center;padding:14px 0}
+.plist{display:flex;flex-direction:column;gap:8px}
+.pl{display:flex;align-items:center;justify-content:space-between;gap:10px;border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.pl b{overflow-wrap:anywhere}
+.pl.me{border-color:var(--me);background:var(--me-soft)}
+.pl.op{border-color:var(--opp)}
+.pill{font:600 12px var(--f-mono);border-radius:99px;padding:3px 10px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.pill.on{color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
+.lanes{display:flex;flex-direction:column;gap:8px}
+.lane{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;font-size:13px}
+.lane .nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lane .num{font:500 13px var(--f-mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;width:0;transition:width .3s}
+.bar.me i{background:var(--me)} .bar.op i{background:var(--opp)}
+.qhead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cat{font:600 12px var(--f-mono);letter-spacing:.08em;border-radius:6px;padding:3px 8px;background:var(--me-soft);color:var(--me)}
+.timer{display:flex;gap:12px;align-items:center}
+.track{flex:1;height:8px;background:var(--line);border-radius:99px;overflow:hidden}
+.fill{height:100%;width:100%;background:var(--me);transition:width .25s linear}
+.fill.low{background:var(--warn)}
+.tnum{font:600 20px var(--f-mono);font-variant-numeric:tabular-nums;min-width:3ch;text-align:right}
+.q{font:600 19px/1.4 var(--f-body);text-wrap:pretty}
+.opts{display:flex;flex-direction:column;gap:10px}
+.opt{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;min-height:56px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:500 16px/1.4 var(--f-body);cursor:pointer}
+.opt:disabled{cursor:default}
+.bub{flex:0 0 30px;height:30px;border-radius:50%;border:2px solid var(--muted);display:grid;place-items:center;font:600 14px var(--f-mono);color:var(--muted)}
+.opt.picked{border-color:var(--me)} .opt.picked .bub{background:var(--me);border-color:var(--me);color:var(--on-me)}
+.opt.best{border-color:var(--ok);background:var(--ok-soft)}
+.opt.bad{border-color:var(--bad);background:var(--bad-soft)}
+.opt .v{margin-left:auto;font:600 13px var(--f-mono);color:var(--muted);white-space:nowrap;padding-left:8px}
+.fb{min-height:24px;font-weight:600}
+.fb.good{color:var(--ok)} .fb.badc{color:var(--bad)} .fb.mid{color:var(--warn)}
+.big{font:800 110px/1 var(--f-display);text-align:center;padding:24px 0}
+.verdict{font:800 30px/1.1 var(--f-display);text-wrap:balance}
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sc{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.sc.win{border-width:2px}
+.sc.me.win{border-color:var(--me)} .sc.op.win{border-color:var(--opp)}
+.sc .n{font-size:13px;font-weight:600;color:var(--muted);overflow-wrap:anywhere}
+.sc .p{font:700 34px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+.sc .d{font-size:13px;color:var(--muted)}
+.strip{display:grid;grid-template-columns:repeat(10,1fr);gap:6px}
+.strip div{display:flex;flex-direction:column;gap:4px;align-items:center;font:500 11px var(--f-mono);color:var(--muted)}
+.dot{width:100%;max-width:22px;aspect-ratio:1;border-radius:50%;border:2px solid var(--line)}
+.dot.g{background:var(--ok);border-color:var(--ok)} .dot.y{background:var(--warn);border-color:var(--warn)} .dot.r{background:var(--bad);border-color:var(--bad)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted)}
+@media (max-width:380px){.big{font-size:84px}.code{font-size:32px}}
+@media (prefers-reduced-motion:reduce){.fill,.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand"><h1>Duel CPNS</h1><span>SKD 1v1</span></div>
+  <div id="app"></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script>
+/* ====== ISI DUA BARIS INI (Supabase > Project Settings > API) ====== */
+var SUPABASE_URL = 'https://upncnwfaecqchstflrpk.supabase.co';
+var SUPABASE_ANON_KEY = 'sb_publishable_-ZyL1w_qee9ePv00Z23saQ_RMn7eSCe';
+/* =================================================================== */
+
+(function(){
+var TIME=30, NQ=10, POLL_MS=2500;
+var QS=[
+ {c:'TWK',q:'Sila ketiga Pancasila berbunyi...',o:['Persatuan Indonesia','Kemanusiaan yang adil dan beradab','Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan','Keadilan sosial bagi seluruh rakyat Indonesia'],k:0},
+ {c:'TWK',q:'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Ketentuan ini terdapat dalam...',o:['Pasal 1 ayat (2) UUD 1945','Pasal 1 ayat (3) UUD 1945','Pasal 2 ayat (1) UUD 1945','Pasal 33 ayat (1) UUD 1945'],k:0},
+ {c:'TWK',q:'Pidato Soekarno tentang dasar negara pada 1 Juni 1945 disampaikan dalam sidang...',o:['BPUPKI','PPKI','Panitia Sembilan','KNIP'],k:0},
+ {c:'TWK',q:'Sumpah Pemuda dicetuskan dalam Kongres Pemuda II pada tahun...',o:['1908','1926','1928','1945'],k:2},
+ {c:'TWK',q:'Lembaga negara yang berwenang mengubah dan menetapkan Undang-Undang Dasar adalah...',o:['DPR','MPR','Mahkamah Konstitusi','Presiden'],k:1},
+ {c:'TWK',q:'Semboyan Bhinneka Tunggal Ika diambil dari kitab Sutasoma karya...',o:['Mpu Prapanca','Mpu Tantular','Mpu Sindok','Mpu Kanwa'],k:1},
+ {c:'TWK',q:'Lembaga yang berwenang menguji undang-undang terhadap Undang-Undang Dasar 1945 adalah...',o:['Mahkamah Agung','Komisi Yudisial','Mahkamah Konstitusi','Dewan Perwakilan Daerah'],k:2},
+ {c:'TWK',q:'Teks Proklamasi Kemerdekaan Indonesia diketik oleh...',o:['Moh. Hatta','Sayuti Melik','Ahmad Soebardjo','Soekarno'],k:1},
+ {c:'TWK',q:'Pengambilan keputusan dengan musyawarah untuk mufakat merupakan pengamalan Pancasila sila ke...',o:['Pertama','Ketiga','Keempat','Kelima'],k:2},
+ {c:'TWK',q:'Cabang-cabang produksi yang penting bagi negara dan menguasai hajat hidup orang banyak dikuasai oleh negara. Ketentuan ini diatur dalam...',o:['Pasal 27 UUD 1945','Pasal 28 UUD 1945','Pasal 33 UUD 1945','Pasal 34 UUD 1945'],k:2},
+ {c:'TIU',q:'DOKTER : RUMAH SAKIT = GURU : ...',o:['Sekolah','Murid','Buku','Ujian'],k:0},
+ {c:'TIU',q:'2, 6, 12, 20, 30, ... Angka selanjutnya adalah...',o:['38','40','42','44'],k:2},
+ {c:'TIU',q:'25% dari 480 sama dengan...',o:['100','120','125','150'],k:1},
+ {c:'TIU',q:'Semua ASN wajib setia kepada Pancasila. Budi adalah seorang ASN. Kesimpulan yang tepat adalah...',o:['Budi tidak wajib setia kepada Pancasila','Budi wajib setia kepada Pancasila','Sebagian ASN tidak setia kepada Pancasila','Tidak dapat ditarik kesimpulan'],k:1},
+ {c:'TIU',q:'Lawan kata (antonim) TRANSPARAN adalah...',o:['Tertutup','Jelas','Terbuka','Nyata'],k:0},
+ {c:'TIU',q:'Sebuah bus melaju dengan kecepatan 60 km/jam. Waktu tempuh untuk jarak 150 km adalah...',o:['2 jam','2,5 jam','3 jam','3,5 jam'],k:1},
+ {c:'TIU',q:'Tiga pekerja menyelesaikan sebuah proyek dalam 12 hari. Jika dikerjakan enam pekerja dengan kecepatan yang sama, proyek selesai dalam...',o:['4 hari','6 hari','8 hari','24 hari'],k:1},
+ {c:'TIU',q:'A, C, F, J, O, ... Huruf selanjutnya adalah...',o:['S','T','U','V'],k:2},
+ {c:'TIU',q:'(15 × 4) − (18 : 3) = ...',o:['14','42','54','66'],k:2},
+ {c:'TIU',q:'Jika hujan turun, jalanan basah. Jalanan tidak basah. Kesimpulan yang pasti benar adalah...',o:['Hujan turun','Hujan tidak turun','Jalanan kering karena panas','Tidak dapat disimpulkan'],k:1},
+ {c:'TKP',q:'Menjelang jam pulang, atasan memberi tugas mendadak yang harus selesai hari ini, padahal Anda ada acara keluarga. Sikap Anda...',o:[['Mengerjakan tugas sampai selesai dan memberi kabar kepada keluarga bahwa Anda akan terlambat',5],['Mengerjakan bagian terpenting lalu menyampaikan sisanya akan diselesaikan besok pagi',4],['Meminta rekan lain mengerjakan tugas tersebut',2],['Menolak karena sudah di luar jam kerja',1]]},
+ {c:'TKP',q:'Rekan satu tim sering datang terlambat sehingga pekerjaan tim terhambat. Sikap Anda...',o:[['Menegur secara pribadi dan menanyakan kendala yang dihadapinya',5],['Melaporkan kepada atasan tanpa berbicara dengannya',3],['Mengerjakan bagiannya diam-diam',2],['Membiarkan saja agar tidak ada konflik',1]]},
+ {c:'TKP',q:'Seorang warga marah karena antrean layanan sangat lama. Sikap Anda...',o:[['Mendengarkan, meminta maaf atas ketidaknyamanan, menjelaskan proses, lalu membantu mempercepat layanan',5],['Menjelaskan aturan antrean dengan tegas',3],['Meminta warga menunggu tanpa penjelasan',2],['Menghindar sampai warga tenang',1]]},
+ {c:'TKP',q:'Anda menemukan kesalahan data pada laporan yang sudah ditandatangani atasan. Sikap Anda...',o:[['Segera menyampaikan kepada atasan beserta usulan perbaikannya',5],['Memberi tahu rekan senior dahulu dan menunggu arahan',3],['Memperbaikinya diam-diam tanpa memberi tahu siapa pun',2],['Menunggu sampai ada yang menyadarinya',1]]}
+];
+function rng(seed){var a=seed>>>0;return function(){a|=0;a=a+0x6D2B79F5|0;var t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296;};}
+function shuffle(arr,r){var a=arr.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(r()*(i+1));var x=a[i];a[i]=a[j];a[j]=x;}return a;}
+function build(seed){
+  var r=rng(seed);
+  function pick(c,n){return shuffle(QS.filter(function(q){return q.c===c;}),r).slice(0,n);}
+  return pick('TWK',4).concat(pick('TIU',4),pick('TKP',2)).map(function(q){
+    var opts=q.c==='TKP'?q.o.map(function(x){return {t:x[0],v:x[1]};}):q.o.map(function(t,i){return {t:t,v:i===q.k?5:0};});
+    return {c:q.c,q:q.q,o:shuffle(opts,r)};
+  });
+}
+/* ---------- State ---------- */
+var S={uid:null,name:'',nameDraft:'',codeDraft:'',code:null,room:null,players:{},phase:'home',round:0,qs:[],idx:0,mine:null,
+  deadline:0,timer:null,answered:false,err:'',busy:false,noDb:false,setup:'',writing:false,dirty:false,cd:3,fb:null,sel:-1,ch:null,poll:null,lastSig:''};
+var sb=null;
+var app=document.getElementById('app');
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function genCode(){var a='ABCDEFGHJKMNPQRSTUVWXYZ23456789',s='';for(var i=0;i<5;i++)s+=a[Math.floor(Math.random()*a.length)];return s;}
+function getUid(){
+  try{var u=sessionStorage.getItem('duel_uid');if(!u){u='u'+Math.random().toString(36).slice(2,12);sessionStorage.setItem('duel_uid',u);}return u;}
+  catch(e){return 'u'+Math.random().toString(36).slice(2,12);}
+}
+function oppDoc(){for(var id in S.players){if(id!==S.uid)return S.players[id];}return null;}
+function oppCur(){var o=oppDoc();return o&&o.round===S.round?o:null;}
+function fail(e){
+  var m=e&&e.message?e.message:'';
+  S.err='Gagal menghubungi Supabase. Cek URL, kunci, dan apakah SQL sudah dijalankan.'+(m?' ('+m+')':'');
+  S.busy=false;render();
+}
+/* ---------- Init ---------- */
+function init(){
+  try{S.name=localStorage.getItem('duel_name')||'';S.nameDraft=S.name;}catch(e){}
+  S.uid=getUid();
+  if(/ISI_/.test(SUPABASE_URL+SUPABASE_ANON_KEY)){S.noDb=true;S.setup='Isi SUPABASE_URL dan SUPABASE_ANON_KEY di bagian atas file index.html.';}
+  else if(!window.supabase||!window.supabase.createClient){S.noDb=true;S.setup='Library Supabase gagal dimuat. Cek koneksi internet.';}
+  else{sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY,{auth:{persistSession:false}});}
+  render();
+}
+/* ---------- Room ---------- */
+function readName(){
+  var n=(S.nameDraft||'').trim().slice(0,16);
+  if(!n){S.err='Isi namamu dulu.';render();return null;}
+  return n;
+}
+async function createRoom(){
+  if(S.busy)return;var name=readName();if(!name)return;
+  S.busy=true;S.err='';render();
+  try{
+    for(var t=0;t<6;t++){
+      var code=genCode();
+      var r=await sb.from('rooms').insert({code:code,seed:(Math.random()*2147483647)|0,round:1});
+      if(!r.error){enter(code,name);return;}
+      if(r.error.code!=='23505'){throw r.error;}
+    }
+    throw {message:'Gagal membuat kode unik.'};
+  }catch(e){fail(e);}
+}
+async function joinRoom(){
+  if(S.busy)return;var name=readName();if(!name)return;
+  var code=(S.codeDraft||'').trim().toUpperCase();
+  if(code.length<4){S.err='Masukkan kode room.';render();return;}
+  S.busy=true;S.err='';render();
+  try{
+    var r=await sb.from('rooms').select('code').eq('code',code).maybeSingle();
+    if(r.error)throw r.error;
+    if(!r.data){S.err='Kode room tidak ditemukan.';S.busy=false;render();return;}
+    var p=await sb.from('players').select('uid').eq('room',code);
+    if(p.error)throw p.error;
+    var ids=p.data.map(function(d){return d.uid;});
+    if(ids.length>=2&&ids.indexOf(S.uid)<0){S.err='Room sudah penuh.';S.busy=false;render();return;}
+    enter(code,name);
+  }catch(e){fail(e);}
+}
+function enter(code,name){
+  S.code=code;S.name=name;S.busy=false;S.err='';S.room=null;S.players={};S.round=0;S.mine=null;
+  try{localStorage.setItem('duel_name',name);}catch(e){}
+  try{
+    S.ch=sb.channel('room-'+code)
+      .on('postgres_changes',{event:'*',schema:'public',table:'players',filter:'room=eq.'+code},sync)
+      .on('postgres_changes',{event:'*',schema:'public',table:'rooms',filter:'code=eq.'+code},sync)
+      .subscribe();
+  }catch(e){}
+  S.poll=setInterval(sync,POLL_MS);
+  S.phase='wait';render();sync();
+}
+async function sync(){
+  if(!S.code)return;
+  var code=S.code;
+  try{
+    var res=await Promise.all([sb.from('rooms').select('*').eq('code',code).maybeSingle(),sb.from('players').select('*').eq('room',code)]);
+    if(S.code!==code||res[0].error||res[1].error)return;
+    if(res[0].data)onRoom(res[0].data);
+    var m={};(res[1].data||[]).forEach(function(d){m[d.uid]=d;});
+    S.players=m;check();
+  }catch(e){}
+}
+function onRoom(r){
+  S.room=r;
+  if(r.round!==S.round){
+    S.round=r.round;S.qs=build(r.seed);S.idx=0;stopTimer();
+    S.mine={name:S.name,round:r.round,ready:false,pts:0,n:0,done:false,log:[]};
+    S.phase='wait';S.fb=null;push();render();
+  }
+}
+function push(){
+  S.dirty=true;if(S.writing)return;S.writing=true;
+  (async function(){
+    while(S.dirty){
+      S.dirty=false;
+      try{
+        var m=S.mine;
+        var r=await sb.from('players').upsert({room:S.code,uid:S.uid,name:m.name,round:m.round,ready:m.ready,pts:m.pts,n:m.n,done:m.done,log:m.log,updated_at:new Date().toISOString()},{onConflict:'room,uid'});
+        if(r.error)throw r.error;
+      }catch(e){fail(e);break;}
+    }
+    S.writing=false;
+  })();
+}
+function sigNow(){
+  var o=oppDoc(),oc=oppCur();
+  return JSON.stringify([S.phase,S.round,S.mine&&S.mine.ready,S.mine&&S.mine.done,o&&o.name,oc&&oc.ready,oc&&oc.done,oc&&oc.pts,oc&&oc.n]);
+}
+function check(){
+  if(!S.mine)return;
+  var o=oppCur();
+  if(S.phase==='wait'){
+    if(S.mine.ready&&o&&o.ready){startCountdown();return;}
+  }else if(S.phase==='play'||S.phase==='count'){updateProgress();return;}
+  else if(S.phase==='finish'){if(o&&o.done)S.phase='result';}
+  if(sigNow()!==S.lastSig)render();
+}
+function setReady(){S.mine.ready=true;push();render();check();}
+function startCountdown(){
+  S.phase='count';S.cd=3;render();
+  var iv=setInterval(function(){
+    S.cd--;
+    if(S.cd<=0){clearInterval(iv);startQuestion(0);}
+    else{var b=document.getElementById('cd');if(b)b.textContent=S.cd;}
+  },800);
+}
+/* ---------- Quiz ---------- */
+function stopTimer(){if(S.timer){clearInterval(S.timer);S.timer=null;}}
+function startQuestion(i){
+  S.phase='play';S.idx=i;S.answered=false;S.fb=null;S.sel=-1;
+  S.deadline=Date.now()+TIME*1000;render();
+  stopTimer();
+  S.timer=setInterval(function(){
+    var left=Math.max(0,(S.deadline-Date.now())/1000);
+    var f=document.getElementById('fill'),t=document.getElementById('tnum');
+    if(f){f.style.width=(left/TIME*100)+'%';f.className='fill'+(left<=8?' low':'');}
+    if(t)t.textContent=Math.ceil(left);
+    if(left<=0)answer(-1);
+  },200);
+}
+function answer(i){
+  if(S.answered||S.phase!=='play')return;
+  S.answered=true;stopTimer();
+  var left=Math.max(0,Math.ceil((S.deadline-Date.now())/1000));
+  var q=S.qs[S.idx];var v=i>=0?q.o[i].v:0;
+  var pts=v*20+(v>=4?left:0);
+  S.mine.log.push([i,pts,TIME-left,v]);S.mine.pts+=pts;S.mine.n=S.idx+1;
+  S.sel=i;S.fb={v:v,pts:pts,timeout:i<0};
+  push();renderQuestion(true);updateProgress();
+  setTimeout(function(){
+    if(S.idx+1<S.qs.length)startQuestion(S.idx+1);
+    else{S.mine.done=true;push();S.phase='finish';render();check();}
+  },1500);
+}
+function updateProgress(){
+  var me=document.getElementById('pMe'),op=document.getElementById('pOpp');
+  var o=oppCur();
+  if(me){me.textContent=S.mine.n+'/'+NQ+' · '+S.mine.pts;}
+  var mb=document.getElementById('bMe');if(mb)mb.style.width=(S.mine.n/NQ*100)+'%';
+  if(op){op.textContent=o?(o.n+'/'+NQ+' · '+o.pts):'menunggu';}
+  var ob=document.getElementById('bOpp');if(ob)ob.style.width=((o?o.n:0)/NQ*100)+'%';
+}
+/* ---------- Rendering ---------- */
+function laneHtml(){
+  var o=oppDoc();
+  return '<div class="lanes">'+
+   '<div class="lane"><span class="nm">Kamu</span><div class="bar me"><i id="bMe"></i></div><span class="num" id="pMe"></span></div>'+
+   '<div class="lane"><span class="nm">'+esc(o&&o.name?o.name:'Lawan')+'</span><div class="bar op"><i id="bOpp"></i></div><span class="num" id="pOpp"></span></div></div>';
+}
+function render(){
+  if(S.phase!=='play')stopTimer();
+  S.lastSig=sigNow();
+  var h='';
+  if(S.phase==='home')h=viewHome();
+  else if(S.phase==='wait')h=viewWait();
+  else if(S.phase==='count')h='<div class="card"><p class="muted" style="text-align:center">Mulai dalam</p><div class="big" id="cd">'+S.cd+'</div>'+laneHtml()+'</div>';
+  else if(S.phase==='play'){app.innerHTML='<div class="card" id="qcard"></div>';renderQuestion(false);return;}
+  else if(S.phase==='finish')h=viewFinish();
+  else if(S.phase==='result')h=viewResult();
+  app.innerHTML=h;
+  if(S.phase==='count')updateProgress();
+}
+function viewHome(){
+  var notes=S.noDb?'<div class="note">'+esc(S.setup)+'</div>':'';
+  var dis=(S.busy||S.noDb)?' disabled':'';
+  return '<div class="card"><h2>Adu cepat jawab soal SKD</h2>'+
+   '<div class="tags"><span class="tag">4 TWK</span><span class="tag">4 TIU</span><span class="tag">2 TKP</span><span class="tag">30 DETIK/SOAL</span></div>'+
+   '<p class="muted">Jawaban benar memberi poin. Makin cepat menjawab, bonusnya makin besar.</p>'+notes+
+   (S.err?'<div class="note err" role="alert">'+esc(S.err)+'</div>':'')+
+   '<label for="name">Nama panggilan</label><input id="name" maxlength="16" autocomplete="nickname" value="'+esc(S.nameDraft)+'" placeholder="mis. Rina">'+
+   '<button class="btn primary" data-act="create"'+dis+'>Buat room baru</button>'+
+   '<div class="sep">atau gabung ke room lawan</div>'+
+   '<div class="row"><input id="code" class="codein" maxlength="5" autocapitalize="characters" autocomplete="off" value="'+esc(S.codeDraft)+'" placeholder="KODE" aria-label="Kode room"><button class="btn" data-act="join"'+dis+'>Gabung</button></div></div>';
+}
+function viewWait(){
+  var o=oppDoc(),oc=oppCur(),mine=S.mine||{ready:false};
+  var meRow='<div class="pl me"><b>'+esc(S.name)+' (kamu)</b><span class="pill'+(mine.ready?' on':'')+'">'+(mine.ready?'SIAP':'BELUM')+'</span></div>';
+  var opRow=o?'<div class="pl op"><b>'+esc(o.name||'Lawan')+'</b><span class="pill'+(oc&&oc.ready?' on':'')+'">'+(oc&&oc.ready?'SIAP':'BELUM')+'</span></div>'
+    :'<div class="pl"><span class="muted">Menunggu lawan bergabung…</span></div>';
+  return '<div class="card"><p class="muted">Kode room. Bagikan ke lawanmu.</p><div class="code" id="codeText">'+esc(S.code)+'</div>'+
+    '<button class="btn" data-act="copy">Salin kode</button>'+
+    (S.err?'<div class="note err" role="alert">'+esc(S.err)+'</div>':'')+
+    '<div class="plist">'+meRow+opRow+'</div>'+
+    '<button class="btn primary" data-act="ready"'+(mine.ready||!S.mine?' disabled':'')+'>'+(mine.ready?'Menunggu lawan siap…':'Aku siap')+'</button>'+
+    '<button class="btn" data-act="leave">Keluar room</button></div>';
+}
+function renderQuestion(answered){
+  var q=S.qs[S.idx];var L='ABCD';
+  var left=Math.max(0,(S.deadline-Date.now())/1000);
+  var h='<div class="qhead"><span class="cat">'+q.c+'</span><span class="muted">Soal '+(S.idx+1)+' dari '+NQ+'</span></div>'+
+    laneHtml()+
+    '<div class="timer"><div class="track"><div class="fill'+(left<=8?' low':'')+'" id="fill" style="width:'+(answered?(left/TIME*100):100)+'%"></div></div><span class="tnum" id="tnum">'+Math.ceil(left)+'</span></div>'+
+    '<p class="q">'+esc(q.q)+'</p><div class="opts">';
+  var best=Math.max.apply(null,q.o.map(function(x){return x.v;}));
+  q.o.forEach(function(op,i){
+    var cls='opt';
+    if(answered){
+      if(op.v===best)cls+=' best';
+      else if(i===S.sel)cls+=' bad';
+      if(i===S.sel)cls+=' picked';
+    }
+    h+='<button class="'+cls+'" data-act="opt" data-i="'+i+'"'+(answered?' disabled':'')+'><span class="bub">'+L[i]+'</span><span>'+esc(op.t)+'</span>'+(answered&&q.c==='TKP'?'<span class="v">'+op.v+' poin</span>':'')+'</button>';
+  });
+  h+='</div><div class="fb" id="fb" aria-live="polite"></div>';
+  document.getElementById('qcard').innerHTML=h;
+  if(answered&&S.fb){
+    var f=document.getElementById('fb'),b=S.fb;
+    if(b.timeout){f.className='fb badc';f.textContent='Waktu habis. +0';}
+    else if(b.v>=best){f.className='fb good';f.textContent='Tepat! +'+b.pts+' poin';}
+    else if(q.c==='TKP'){f.className='fb mid';f.textContent='Kurang ideal. +'+b.pts+' poin';}
+    else{f.className='fb badc';f.textContent='Kurang tepat. +0';}
+  }
+  updateProgress();
+}
+function viewFinish(){
+  return '<div class="card"><h2>Selesai. Menunggu lawan…</h2><p class="muted">Skormu sudah tersimpan. Hasil akhir muncul begitu lawan selesai.</p>'+laneHtml()+
+   '<button class="btn" data-act="leave">Keluar room</button></div>';
+}
+function dotClass(e){
+  if(!e||e[0]<0)return 'r';
+  var v=e[3];return v>=5?'g':v>=3?'y':'r';
+}
+function stat(d){
+  var log=d.log||[],right=0,tm=0;
+  log.forEach(function(e){if(e[3]>=5)right++;tm+=e[2];});
+  return {right:right,avg:log.length?Math.round(tm/log.length*10)/10:0};
+}
+function viewResult(){
+  var m=S.mine,o=oppCur()||{pts:0,log:[],name:'Lawan'};
+  var win=m.pts>o.pts?'me':m.pts<o.pts?'op':'tie';
+  var verdict=win==='me'?'Kamu menang!':win==='op'?esc(o.name||'Lawan')+' menang':'Seri!';
+  var sm=stat(m),so=stat(o);
+  var strip='';
+  for(var i=0;i<NQ;i++){
+    strip+='<div><span class="dot '+dotClass(m.log[i])+'"></span><span class="dot '+dotClass(o.log[i])+'"></span><span>'+(i+1)+'</span></div>';
+  }
+  return '<div class="card"><div class="verdict">'+verdict+'</div>'+
+   '<div class="scores">'+
+    '<div class="sc me'+(win==='me'?' win':'')+'"><div class="n">'+esc(S.name)+' (kamu)</div><div class="p">'+m.pts+'</div><div class="d">'+sm.right+' jawaban tepat · rata-rata '+sm.avg+' dtk</div></div>'+
+    '<div class="sc op'+(win==='op'?' win':'')+'"><div class="n">'+esc(o.name||'Lawan')+'</div><div class="p">'+o.pts+'</div><div class="d">'+so.right+' jawaban tepat · rata-rata '+so.avg+' dtk</div></div>'+
+   '</div>'+
+   '<label>Per soal (atas: kamu, bawah: lawan)</label><div class="strip">'+strip+'</div>'+
+   '<div class="legend"><span>Hijau: jawaban terbaik</span><span>Kuning: sebagian poin</span><span>Merah: salah atau waktu habis</span></div>'+
+   '<button class="btn primary" data-act="rematch">Main lagi, soal baru</button>'+
+   '<button class="btn" data-act="leave">Keluar room</button></div>';
+}
+/* ---------- Actions ---------- */
+async function rematch(){
+  if(!S.room||S.room.round!==S.round)return;
+  try{
+    var r=await sb.from('rooms').update({seed:(Math.random()*2147483647)|0,round:S.round+1}).eq('code',S.code).eq('round',S.round);
+    if(r.error)throw r.error;
+    sync();
+  }catch(e){fail(e);}
+}
+function leave(){
+  stopTimer();
+  if(S.poll){clearInterval(S.poll);S.poll=null;}
+  if(S.ch){try{sb.removeChannel(S.ch);}catch(e){}S.ch=null;}
+  if(sb&&S.code){try{sb.from('players').delete().eq('room',S.code).eq('uid',S.uid).then(function(){},function(){});}catch(e){}}
+  S.code=null;S.room=null;S.players={};S.mine=null;S.round=0;S.phase='home';S.err='';S.busy=false;S.dirty=false;render();
+}
+function selectCode(){var el=document.getElementById('codeText');if(!el)return;var r=document.createRange();r.selectNodeContents(el);var s=getSelection();s.removeAllRanges();s.addRange(r);}
+function copyCode(btn){
+  function done(ok){btn.textContent=ok?'Kode tersalin':'Tekan lama pada kode untuk menyalin';setTimeout(function(){btn.textContent='Salin kode';},2000);}
+  try{navigator.clipboard.writeText(S.code).then(function(){done(true);},function(){selectCode();done(false);});}catch(e){selectCode();done(false);}
+}
+app.addEventListener('click',function(e){
+  var b=e.target.closest('[data-act]');if(!b||b.disabled)return;var a=b.dataset.act;
+  if(a==='create')createRoom();else if(a==='join')joinRoom();else if(a==='ready')setReady();
+  else if(a==='copy')copyCode(b);else if(a==='leave')leave();else if(a==='opt')answer(+b.dataset.i);else if(a==='rematch')rematch();
+});
+app.addEventListener('input',function(e){
+  if(e.target.id==='name')S.nameDraft=e.target.value;
+  if(e.target.id==='code')S.codeDraft=e.target.value.toUpperCase();
+});
+init();
+})();
+</script>
+</body>
+</html>
