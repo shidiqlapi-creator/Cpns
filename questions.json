@@ -1,0 +1,2862 @@
+[
+ {
+  "c": "TWK",
+  "q": "Sila pertama Pancasila berbunyi...",
+  "o": [
+   "Ketuhanan Yang Maha Esa",
+   "Kemanusiaan yang adil dan beradab",
+   "Persatuan Indonesia",
+   "Keadilan sosial bagi seluruh rakyat Indonesia"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Lambang sila kedua Pancasila adalah...",
+  "o": [
+   "Bintang",
+   "Rantai",
+   "Pohon beringin",
+   "Kepala banteng"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Lambang sila keempat Pancasila adalah...",
+  "o": [
+   "Padi dan kapas",
+   "Pohon beringin",
+   "Kepala banteng",
+   "Rantai"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Jumlah bulu pada sayap masing-masing sisi Garuda Pancasila adalah...",
+  "o": [
+   "8",
+   "17",
+   "19",
+   "45"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Semboyan Bhinneka Tunggal Ika sebagai bagian lambang negara diatur dalam...",
+  "o": [
+   "Pasal 35 UUD 1945",
+   "Pasal 36 UUD 1945",
+   "Pasal 36A UUD 1945",
+   "Pasal 36B UUD 1945"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Bendera negara Sang Merah Putih diatur dalam UUD 1945 Pasal...",
+  "o": [
+   "Pasal 34",
+   "Pasal 35",
+   "Pasal 36",
+   "Pasal 37"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Bahasa negara Indonesia ditetapkan dalam UUD 1945 Pasal...",
+  "o": [
+   "Pasal 35",
+   "Pasal 36",
+   "Pasal 36B",
+   "Pasal 36C"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Negara Indonesia adalah negara hukum. Ketentuan ini terdapat dalam...",
+  "o": [
+   "Pasal 1 ayat (1) UUD 1945",
+   "Pasal 1 ayat (2) UUD 1945",
+   "Pasal 1 ayat (3) UUD 1945",
+   "Pasal 2 ayat (1) UUD 1945"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Setiap warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan, diatur dalam...",
+  "o": [
+   "Pasal 27 ayat (1) UUD 1945",
+   "Pasal 28 UUD 1945",
+   "Pasal 29 ayat (1) UUD 1945",
+   "Pasal 30 ayat (1) UUD 1945"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Negara menjamin kemerdekaan tiap penduduk untuk memeluk agamanya masing-masing. Ketentuan ini terdapat dalam...",
+  "o": [
+   "Pasal 28E ayat (1)",
+   "Pasal 29 ayat (2)",
+   "Pasal 31 ayat (1)",
+   "Pasal 32 ayat (1)"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Hak dan kewajiban warga negara ikut serta dalam usaha pembelaan negara diatur dalam...",
+  "o": [
+   "Pasal 27 ayat (3) dan Pasal 30 UUD 1945",
+   "Pasal 31 UUD 1945",
+   "Pasal 33 UUD 1945",
+   "Pasal 34 UUD 1945"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Negara memprioritaskan anggaran pendidikan sekurang-kurangnya...",
+  "o": [
+   "10% dari APBN dan APBD",
+   "15% dari APBN dan APBD",
+   "20% dari APBN dan APBD",
+   "25% dari APBN dan APBD"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Perubahan (amandemen) UUD 1945 dilakukan sebanyak...",
+  "o": [
+   "Dua kali",
+   "Tiga kali",
+   "Empat kali",
+   "Lima kali"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Masa jabatan Presiden dan Wakil Presiden menurut UUD 1945 adalah...",
+  "o": [
+   "Lima tahun dan dapat dipilih kembali hanya untuk satu kali masa jabatan",
+   "Empat tahun dan dapat dipilih kembali tanpa batas",
+   "Lima tahun dan dapat dipilih kembali tanpa batas",
+   "Tujuh tahun dan tidak dapat dipilih kembali"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Sistem pemerintahan yang dianut Indonesia berdasarkan UUD 1945 adalah...",
+  "o": [
+   "Parlementer",
+   "Presidensial",
+   "Semi-presidensial",
+   "Monarki konstitusional"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Fungsi Dewan Perwakilan Rakyat adalah...",
+  "o": [
+   "Legislasi, anggaran, dan pengawasan",
+   "Yudikatif, eksekutif, dan legislasi",
+   "Pengujian undang-undang dan pengawasan hakim",
+   "Pemeriksaan keuangan negara dan pertahanan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Lembaga negara yang bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara adalah...",
+  "o": [
+   "Badan Pemeriksa Keuangan",
+   "Bank Indonesia",
+   "Kementerian Keuangan",
+   "Mahkamah Agung"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Lembaga negara yang berwenang mengusulkan calon hakim agung dan menjaga kehormatan hakim adalah...",
+  "o": [
+   "Mahkamah Konstitusi",
+   "Komisi Yudisial",
+   "Komisi Pemberantasan Korupsi",
+   "Badan Pemeriksa Keuangan"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Anggota Dewan Perwakilan Daerah dipilih dari setiap...",
+  "o": [
+   "Kabupaten",
+   "Kecamatan",
+   "Provinsi",
+   "Partai politik"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Peraturan perundang-undangan yang berada tepat di bawah Undang-Undang/Perppu dalam hierarki adalah...",
+  "o": [
+   "Peraturan Pemerintah",
+   "Peraturan Presiden",
+   "Peraturan Daerah Provinsi",
+   "Ketetapan MPR"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Urutan hierarki peraturan perundang-undangan yang benar dari yang tertinggi adalah...",
+  "o": [
+   "UUD 1945, Ketetapan MPR, UU/Perppu, Peraturan Pemerintah",
+   "UUD 1945, UU/Perppu, Ketetapan MPR, Peraturan Pemerintah",
+   "Ketetapan MPR, UUD 1945, UU/Perppu, Peraturan Pemerintah",
+   "UUD 1945, Peraturan Pemerintah, UU/Perppu, Ketetapan MPR"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Undang-undang yang mengatur Aparatur Sipil Negara yang berlaku saat ini adalah...",
+  "o": [
+   "UU No. 5 Tahun 2014",
+   "UU No. 20 Tahun 2023",
+   "UU No. 43 Tahun 1999",
+   "UU No. 8 Tahun 1974"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Nilai dasar ASN yang dikenal dengan akronim BerAKHLAK TIDAK mencakup...",
+  "o": [
+   "Akuntabel",
+   "Harmonis",
+   "Kolaboratif",
+   "Inovatif"
+  ],
+  "k": 3
+ },
+ {
+  "c": "TWK",
+  "q": "Huruf 'B' pada BerAKHLAK merupakan singkatan dari...",
+  "o": [
+   "Bersih",
+   "Berorientasi pelayanan",
+   "Bertanggung jawab",
+   "Berintegritas"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Undang-undang yang mengatur pemerintahan daerah dan otonomi daerah adalah...",
+  "o": [
+   "UU No. 23 Tahun 2014",
+   "UU No. 12 Tahun 2011",
+   "UU No. 30 Tahun 2002",
+   "UU No. 3 Tahun 2022"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Komisi Pemberantasan Korupsi (KPK) dibentuk berdasarkan undang-undang tahun...",
+  "o": [
+   "1999",
+   "2002",
+   "2004",
+   "2008"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Ibu kota negara baru Indonesia, Nusantara, berada di provinsi...",
+  "o": [
+   "Kalimantan Tengah",
+   "Kalimantan Selatan",
+   "Kalimantan Timur",
+   "Kalimantan Barat"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Pancasila sebagai ideologi terbuka berarti...",
+  "o": [
+   "Nilai dasarnya dapat diganti sesuai zaman",
+   "Nilai dasarnya tetap, sedangkan penjabarannya dapat berkembang mengikuti zaman",
+   "Tidak boleh ditafsirkan sama sekali",
+   "Hanya berlaku bagi pemerintah"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Pancasila sebagai dasar negara yang final disahkan oleh PPKI pada tanggal...",
+  "o": [
+   "1 Juni 1945",
+   "22 Juni 1945",
+   "17 Agustus 1945",
+   "18 Agustus 1945"
+  ],
+  "k": 3
+ },
+ {
+  "c": "TWK",
+  "q": "Hari Lahir Pancasila diperingati setiap tanggal...",
+  "o": [
+   "1 Juni",
+   "22 Juni",
+   "17 Agustus",
+   "18 Agustus"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Panitia Sembilan menghasilkan rumusan dasar negara yang dikenal sebagai...",
+  "o": [
+   "Piagam Jakarta",
+   "Dekrit Presiden",
+   "Teks Proklamasi",
+   "Deklarasi Djuanda"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Ketua BPUPKI adalah...",
+  "o": [
+   "Soekarno",
+   "Mohammad Hatta",
+   "dr. Radjiman Wedyodiningrat",
+   "Ki Bagus Hadikusumo"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Ketua PPKI adalah...",
+  "o": [
+   "Soekarno",
+   "Mohammad Hatta",
+   "Ahmad Soebardjo",
+   "Sutan Sjahrir"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Peristiwa pengamanan Soekarno-Hatta oleh golongan muda pada 16 Agustus 1945 dikenal dengan...",
+  "o": [
+   "Peristiwa Rengasdengklok",
+   "Peristiwa Surabaya",
+   "Peristiwa Bandung Lautan Api",
+   "Peristiwa Madiun"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Proklamasi Kemerdekaan Indonesia dibacakan di...",
+  "o": [
+   "Jalan Pegangsaan Timur No. 56 Jakarta",
+   "Lapangan Ikada",
+   "Gedung Volksraad",
+   "Rengasdengklok"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Bendera pusaka Sang Merah Putih yang dikibarkan saat Proklamasi dijahit oleh...",
+  "o": [
+   "Fatmawati",
+   "Rachmi Hatta",
+   "S.K. Trimurti",
+   "Maria Ulfah"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Organisasi Budi Utomo didirikan pada tahun...",
+  "o": [
+   "1905",
+   "1908",
+   "1912",
+   "1928"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Hari Kebangkitan Nasional diperingati setiap tanggal...",
+  "o": [
+   "20 Mei",
+   "2 Mei",
+   "28 Oktober",
+   "10 November"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Lagu Indonesia Raya pertama kali dikumandangkan pada...",
+  "o": [
+   "Kongres Pemuda I",
+   "Kongres Pemuda II",
+   "Sidang BPUPKI",
+   "Proklamasi 17 Agustus 1945"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Pencipta lagu Indonesia Raya adalah...",
+  "o": [
+   "Ismail Marzuki",
+   "W.R. Supratman",
+   "Ibu Sud",
+   "C. Simanjuntak"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Perjanjian yang dilakukan di atas kapal USS Renville terjadi pada tahun...",
+  "o": [
+   "1946",
+   "1947",
+   "1948",
+   "1949"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Hasil Konferensi Meja Bundar (KMB) 1949 adalah...",
+  "o": [
+   "Belanda mengakui kedaulatan RIS pada 27 Desember 1949",
+   "Belanda menyerahkan Irian Barat",
+   "Pembentukan ASEAN",
+   "Penetapan UUD 1945"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Dekrit Presiden 5 Juli 1959 berisi...",
+  "o": [
+   "Kembali ke UUD 1945",
+   "Pembentukan Orde Baru",
+   "Pengunduran diri Presiden",
+   "Pembentukan KNIP"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Surat Perintah Sebelas Maret (Supersemar) dikeluarkan pada tahun...",
+  "o": [
+   "1959",
+   "1965",
+   "1966",
+   "1998"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Presiden Soeharto menyatakan berhenti dari jabatannya pada tanggal...",
+  "o": [
+   "21 Mei 1998",
+   "12 Mei 1998",
+   "1 Juni 1998",
+   "20 Oktober 1999"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Pertempuran 10 November 1945 terjadi di kota...",
+  "o": [
+   "Bandung",
+   "Semarang",
+   "Surabaya",
+   "Medan"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Konferensi Asia Afrika 1955 diselenggarakan di...",
+  "o": [
+   "Jakarta",
+   "Bandung",
+   "Yogyakarta",
+   "Surabaya"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "ASEAN didirikan pada tanggal 8 Agustus 1967 di...",
+  "o": [
+   "Jakarta",
+   "Manila",
+   "Kuala Lumpur",
+   "Bangkok"
+  ],
+  "k": 3
+ },
+ {
+  "c": "TWK",
+  "q": "Deklarasi Djuanda 13 Desember 1957 menyatakan bahwa...",
+  "o": [
+   "Laut di antara pulau-pulau Indonesia adalah bagian dari wilayah Indonesia",
+   "Indonesia merdeka",
+   "Indonesia memiliki ZEE 200 mil",
+   "Presiden dipilih langsung"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Konsep cara pandang bangsa Indonesia mengenai diri dan lingkungannya berdasarkan Pancasila dan UUD 1945 disebut...",
+  "o": [
+   "Wawasan Nusantara",
+   "Ketahanan Nasional",
+   "Politik Etis",
+   "Demokrasi Terpimpin"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Astagatra dalam ketahanan nasional terdiri atas...",
+  "o": [
+   "Trigatra dan Pancagatra",
+   "Dwigatra dan Pancagatra",
+   "Trigatra dan Tetragatra",
+   "Pancagatra dan Hexagatra"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Prasasti Yupa merupakan peninggalan Kerajaan...",
+  "o": [
+   "Tarumanegara",
+   "Kutai",
+   "Sriwijaya",
+   "Mataram Kuno"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Sumpah Palapa diucapkan oleh...",
+  "o": [
+   "Hayam Wuruk",
+   "Gajah Mada",
+   "Raden Wijaya",
+   "Mpu Prapanca"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Cultuurstelsel (Tanam Paksa) diberlakukan oleh Gubernur Jenderal...",
+  "o": [
+   "Daendels",
+   "Raffles",
+   "Van den Bosch",
+   "Van Deventer"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Program Politik Etis (Trias Van Deventer) terdiri atas...",
+  "o": [
+   "Irigasi, edukasi, dan emigrasi",
+   "Irigasi, industri, dan ekspor",
+   "Edukasi, pajak, dan emigrasi",
+   "Transmigrasi, edukasi, dan perdagangan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Perang Diponegoro (Perang Jawa) berlangsung pada tahun...",
+  "o": [
+   "1825–1830",
+   "1873–1904",
+   "1817",
+   "1859–1863"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Pahlawan nasional yang memimpin perlawanan rakyat Maluku tahun 1817 adalah...",
+  "o": [
+   "Pattimura",
+   "Sultan Hasanuddin",
+   "Imam Bonjol",
+   "Teuku Umar"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Hari Pendidikan Nasional diperingati setiap tanggal...",
+  "o": [
+   "2 Mei",
+   "20 Mei",
+   "17 Agustus",
+   "28 Oktober"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Bapak Pendidikan Nasional yang mendirikan Taman Siswa adalah...",
+  "o": [
+   "Ki Hajar Dewantara",
+   "R.A. Kartini",
+   "Dr. Soetomo",
+   "K.H. Ahmad Dahlan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Sikap yang mencerminkan toleransi antarumat beragama adalah...",
+  "o": [
+   "Menghormati perayaan hari besar agama lain",
+   "Memaksakan keyakinan kepada orang lain",
+   "Menolak bekerja sama dengan pemeluk agama lain",
+   "Mengejek ritual agama lain"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Sikap yang paling tepat untuk menumbuhkan semangat persatuan di lingkungan majemuk adalah...",
+  "o": [
+   "Mengutamakan kepentingan kelompok sendiri",
+   "Menjunjung musyawarah dan saling menghargai perbedaan",
+   "Menghindari pergaulan dengan suku lain",
+   "Memaksakan adat sendiri"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Contoh pengamalan sila kelima Pancasila adalah...",
+  "o": [
+   "Bersikap adil dan gotong royong dalam kehidupan sosial",
+   "Beribadah sesuai agama masing-masing",
+   "Menjaga persatuan dalam keberagaman",
+   "Mengutamakan musyawarah"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Contoh pengamalan sila ketiga Pancasila adalah...",
+  "o": [
+   "Cinta tanah air dan bangga menggunakan produk dalam negeri",
+   "Menghormati hak orang lain",
+   "Menjalankan ibadah",
+   "Menerima hasil musyawarah"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Contoh pengamalan sila kedua Pancasila adalah...",
+  "o": [
+   "Tidak membeda-bedakan manusia berdasarkan suku, agama, dan status",
+   "Bermusyawarah dalam mengambil keputusan",
+   "Membela tanah air",
+   "Taat pada ajaran agama"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Hak asasi manusia di Indonesia diatur dalam UUD 1945 Bab...",
+  "o": [
+   "XA (Pasal 28A–28J)",
+   "XI",
+   "XIII",
+   "XV"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Pemilihan umum di Indonesia dilaksanakan setiap...",
+  "o": [
+   "Tiga tahun",
+   "Empat tahun",
+   "Lima tahun",
+   "Enam tahun"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TWK",
+  "q": "Asas pemilu di Indonesia dikenal dengan akronim...",
+  "o": [
+   "LUBER JURDIL",
+   "LUGAS JURDIL",
+   "JUJUR ADIL",
+   "LUBER TERTIB"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Kata 'JURDIL' dalam asas pemilu berarti...",
+  "o": [
+   "Jujur dan adil",
+   "Jelas dan murni",
+   "Jaya dan teladan",
+   "Jernih dan lugas"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Lembaga penyelenggara pemilu di Indonesia adalah...",
+  "o": [
+   "KPU",
+   "BPK",
+   "MPR",
+   "KPK"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Mahkamah Konstitusi berwenang antara lain...",
+  "o": [
+   "Memutus sengketa hasil pemilu",
+   "Memutus perkara pidana umum",
+   "Mengangkat presiden",
+   "Membentuk undang-undang"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TWK",
+  "q": "Presiden dan Wakil Presiden dipilih langsung oleh rakyat untuk pertama kalinya pada tahun...",
+  "o": [
+   "1999",
+   "2004",
+   "2009",
+   "2014"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TWK",
+  "q": "Negara kesatuan berbentuk republik dinyatakan dalam UUD 1945 Pasal...",
+  "o": [
+   "1 ayat (1)",
+   "1 ayat (2)",
+   "2 ayat (1)",
+   "3 ayat (1)"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "15% dari 200 sama dengan...",
+  "o": [
+   "20",
+   "25",
+   "30",
+   "35"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "3/4 + 1/8 = ...",
+  "o": [
+   "4/12",
+   "7/8",
+   "5/6",
+   "1"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "0,25 × 80 = ...",
+  "o": [
+   "15",
+   "20",
+   "25",
+   "30"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "3, 6, 12, 24, 48, ... Angka selanjutnya adalah...",
+  "o": [
+   "60",
+   "72",
+   "96",
+   "108"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "1, 4, 9, 16, 25, ... Angka selanjutnya adalah...",
+  "o": [
+   "30",
+   "34",
+   "36",
+   "49"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "2, 3, 5, 7, 11, 13, ... Angka selanjutnya adalah...",
+  "o": [
+   "15",
+   "17",
+   "19",
+   "21"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "100, 91, 82, 73, ... Angka selanjutnya adalah...",
+  "o": [
+   "62",
+   "63",
+   "64",
+   "65"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "1, 1, 2, 3, 5, 8, ... Angka selanjutnya adalah...",
+  "o": [
+   "11",
+   "12",
+   "13",
+   "14"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "2, 5, 10, 17, 26, ... Angka selanjutnya adalah...",
+  "o": [
+   "35",
+   "36",
+   "37",
+   "38"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "81, 27, 9, 3, ... Angka selanjutnya adalah...",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "6"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Nilai rata-rata dari 70, 80, 90, dan 60 adalah...",
+  "o": [
+   "70",
+   "75",
+   "78",
+   "80"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Sebuah motor melaju 40 km/jam selama 3 jam. Jarak yang ditempuh adalah...",
+  "o": [
+   "100 km",
+   "110 km",
+   "120 km",
+   "130 km"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Harga sebuah tas Rp200.000 mendapat diskon 20%. Harga setelah diskon adalah...",
+  "o": [
+   "Rp140.000",
+   "Rp150.000",
+   "Rp160.000",
+   "Rp180.000"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Perbandingan umur ayah dan anak adalah 5 : 2. Jika jumlah umur mereka 56 tahun, umur anak adalah...",
+  "o": [
+   "14 tahun",
+   "16 tahun",
+   "20 tahun",
+   "40 tahun"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Empat pekerja menyelesaikan suatu pekerjaan dalam 15 hari. Jika dikerjakan 6 pekerja, pekerjaan selesai dalam...",
+  "o": [
+   "8 hari",
+   "10 hari",
+   "12 hari",
+   "22 hari"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Keliling persegi panjang dengan panjang 12 cm dan lebar 8 cm adalah...",
+  "o": [
+   "20 cm",
+   "32 cm",
+   "40 cm",
+   "96 cm"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "√144 + √81 = ...",
+  "o": [
+   "19",
+   "20",
+   "21",
+   "23"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "2⁵ + 3² = ...",
+  "o": [
+   "19",
+   "29",
+   "41",
+   "49"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "KPK dari 12 dan 18 adalah...",
+  "o": [
+   "6",
+   "24",
+   "36",
+   "72"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "FPB dari 24 dan 36 adalah...",
+  "o": [
+   "6",
+   "8",
+   "12",
+   "24"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "3,5 jam sama dengan... menit",
+  "o": [
+   "180",
+   "200",
+   "210",
+   "240"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Uang Rp1.200.000 dibagi kepada tiga orang dengan perbandingan 1 : 2 : 3. Bagian terbesar adalah...",
+  "o": [
+   "Rp400.000",
+   "Rp500.000",
+   "Rp600.000",
+   "Rp700.000"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Modal Rp1.000.000 dibungakan dengan bunga tunggal 10% per tahun. Bunga setelah 2 tahun adalah...",
+  "o": [
+   "Rp100.000",
+   "Rp150.000",
+   "Rp200.000",
+   "Rp250.000"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Jika 40% dari suatu bilangan adalah 60, bilangan tersebut adalah...",
+  "o": [
+   "100",
+   "120",
+   "150",
+   "240"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "5 + 3 × 4 − 2 = ...",
+  "o": [
+   "13",
+   "15",
+   "30",
+   "32"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Dalam suatu kelas terdapat 40 siswa dan 60% di antaranya perempuan. Banyak siswa laki-laki adalah...",
+  "o": [
+   "12",
+   "16",
+   "20",
+   "24"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "2/5 dari 350 adalah...",
+  "o": [
+   "120",
+   "140",
+   "150",
+   "175"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "B, D, G, K, P, ... Huruf selanjutnya adalah...",
+  "o": [
+   "T",
+   "U",
+   "V",
+   "W"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Z, X, V, T, R, ... Huruf selanjutnya adalah...",
+  "o": [
+   "O",
+   "P",
+   "Q",
+   "S"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Jumlah tiga bilangan bulat berurutan adalah 72. Bilangan terbesarnya adalah...",
+  "o": [
+   "23",
+   "24",
+   "25",
+   "26"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Selisih dua bilangan 12 dan jumlahnya 40. Bilangan yang lebih besar adalah...",
+  "o": [
+   "24",
+   "26",
+   "28",
+   "30"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Pada pelemparan sebuah dadu, peluang muncul mata dadu genap adalah...",
+  "o": [
+   "1/6",
+   "1/3",
+   "1/2",
+   "2/3"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Enam orang saling berjabat tangan satu kali dengan setiap orang lainnya. Jumlah jabat tangan seluruhnya adalah...",
+  "o": [
+   "12",
+   "15",
+   "30",
+   "36"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Sudut yang dibentuk jarum jam pada pukul 03.00 adalah...",
+  "o": [
+   "60°",
+   "75°",
+   "90°",
+   "120°"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "API : PANAS = ES : ...",
+  "o": [
+   "Dingin",
+   "Air",
+   "Beku",
+   "Kulkas"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "PETANI : SAWAH = NELAYAN : ...",
+  "o": [
+   "Ikan",
+   "Laut",
+   "Jaring",
+   "Perahu"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "PENULIS : NOVEL = PELUKIS : ...",
+  "o": [
+   "Kuas",
+   "Kanvas",
+   "Lukisan",
+   "Galeri"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "JAM : WAKTU = TERMOMETER : ...",
+  "o": [
+   "Panas",
+   "Suhu",
+   "Demam",
+   "Air raksa"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "MATA : MELIHAT = TELINGA : ...",
+  "o": [
+   "Suara",
+   "Mendengar",
+   "Musik",
+   "Berbicara"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "GURU : MENGAJAR = DOKTER : ...",
+  "o": [
+   "Rumah sakit",
+   "Mengobati",
+   "Obat",
+   "Pasien"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "SEPATU : KAKI = TOPI : ...",
+  "o": [
+   "Kepala",
+   "Rambut",
+   "Tangan",
+   "Panas"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Sinonim PRODUKTIF adalah...",
+  "o": [
+   "Berdaya hasil",
+   "Malas",
+   "Konsumtif",
+   "Berlebihan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Sinonim EFEKTIF adalah...",
+  "o": [
+   "Berhasil guna",
+   "Boros",
+   "Lambat",
+   "Mahal"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Sinonim AKURAT adalah...",
+  "o": [
+   "Tepat",
+   "Kira-kira",
+   "Lambat",
+   "Rumit"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Sinonim KREDIBEL adalah...",
+  "o": [
+   "Dapat dipercaya",
+   "Meragukan",
+   "Populer",
+   "Terkenal"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Sinonim FLEKSIBEL adalah...",
+  "o": [
+   "Luwes",
+   "Kaku",
+   "Keras",
+   "Tegas"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Antonim OPTIMIS adalah...",
+  "o": [
+   "Pesimis",
+   "Yakin",
+   "Antusias",
+   "Realistis"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Antonim KONKRET adalah...",
+  "o": [
+   "Nyata",
+   "Abstrak",
+   "Jelas",
+   "Padat"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Antonim HETEROGEN adalah...",
+  "o": [
+   "Beragam",
+   "Majemuk",
+   "Homogen",
+   "Kompleks"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Antonim INFERIOR adalah...",
+  "o": [
+   "Rendah",
+   "Superior",
+   "Biasa",
+   "Lemah"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Antonim EKSPLISIT adalah...",
+  "o": [
+   "Tersurat",
+   "Jelas",
+   "Implisit",
+   "Terang"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Antonim PROGRESIF adalah...",
+  "o": [
+   "Konservatif",
+   "Dinamis",
+   "Maju",
+   "Modern"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Sinonim DISIPLIN adalah...",
+  "o": [
+   "Taat pada tata tertib",
+   "Semaunya",
+   "Bebas",
+   "Lalai"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Semua mamalia bernapas dengan paru-paru. Paus adalah mamalia. Kesimpulannya...",
+  "o": [
+   "Paus bernapas dengan paru-paru",
+   "Paus bukan mamalia",
+   "Sebagian paus tidak bernapas dengan paru-paru",
+   "Tidak dapat disimpulkan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Jika rajin belajar maka lulus ujian. Andi tidak lulus ujian. Kesimpulannya...",
+  "o": [
+   "Andi rajin belajar",
+   "Andi tidak rajin belajar",
+   "Andi malas karena tidak lulus",
+   "Tidak dapat disimpulkan"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Jika hari Senin, pegawai memakai seragam. Hari ini Senin. Kesimpulannya...",
+  "o": [
+   "Pegawai memakai seragam",
+   "Pegawai tidak memakai seragam",
+   "Hari ini libur",
+   "Tidak dapat disimpulkan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Andi lebih tinggi dari Budi, Budi lebih tinggi dari Cici. Pernyataan yang pasti benar adalah...",
+  "o": [
+   "Cici lebih tinggi dari Andi",
+   "Andi lebih tinggi dari Cici",
+   "Budi paling pendek",
+   "Cici lebih tinggi dari Budi"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "A lebih berat dari B, C lebih ringan dari B, dan D lebih berat dari A. Yang paling ringan adalah...",
+  "o": [
+   "A",
+   "B",
+   "C",
+   "D"
+  ],
+  "k": 2
+ },
+ {
+  "c": "TIU",
+  "q": "Semua kucing adalah hewan. Sebagian hewan bersifat buas. Kesimpulan yang tepat adalah...",
+  "o": [
+   "Semua kucing buas",
+   "Tidak ada kucing yang buas",
+   "Sebagian kucing buas",
+   "Tidak dapat disimpulkan apakah kucing buas"
+  ],
+  "k": 3
+ },
+ {
+  "c": "TIU",
+  "q": "Jika harga naik, permintaan turun. Permintaan tidak turun. Kesimpulannya...",
+  "o": [
+   "Harga naik",
+   "Harga tidak naik",
+   "Harga turun",
+   "Tidak dapat disimpulkan"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "10 hari setelah hari Rabu adalah hari...",
+  "o": [
+   "Jumat",
+   "Sabtu",
+   "Minggu",
+   "Senin"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Jika kemarin adalah hari Selasa, maka besok adalah hari...",
+  "o": [
+   "Rabu",
+   "Kamis",
+   "Jumat",
+   "Senin"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Ayah dari ibu Dina adalah ... bagi Dina.",
+  "o": [
+   "Paman",
+   "Kakek",
+   "Ayah",
+   "Kakak"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TIU",
+  "q": "Jika KUDA ditulis LVEB (setiap huruf digeser satu huruf ke depan), maka MEJA ditulis...",
+  "o": [
+   "NFKB",
+   "NFJB",
+   "NEKB",
+   "LFKB"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Jika 5 mesin membuat 5 barang dalam 5 menit, maka 100 mesin membuat 100 barang dalam...",
+  "o": [
+   "5 menit",
+   "20 menit",
+   "50 menit",
+   "100 menit"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Semua peserta tes membawa kartu ujian. Rina peserta tes. Kesimpulannya...",
+  "o": [
+   "Rina membawa kartu ujian",
+   "Rina tidak membawa kartu ujian",
+   "Sebagian peserta tidak membawa kartu",
+   "Tidak dapat disimpulkan"
+  ],
+  "k": 0
+ },
+ {
+  "c": "TIU",
+  "q": "Semua ASN adalah pegawai. Sebagian pegawai adalah guru. Kesimpulan yang pasti benar adalah...",
+  "o": [
+   "Semua guru adalah ASN",
+   "Sebagian ASN adalah guru",
+   "Tidak ada ASN yang guru",
+   "Tidak dapat ditarik kesimpulan pasti tentang ASN yang guru"
+  ],
+  "k": 3
+ },
+ {
+  "c": "TIU",
+  "q": "Lima orang antre. Ani di depan Beni, Beni di depan Cici, dan Dedi berada tepat di belakang Cici. Urutan tepat di belakang Beni adalah...",
+  "o": [
+   "Ani",
+   "Cici",
+   "Dedi",
+   "Tidak ada"
+  ],
+  "k": 1
+ },
+ {
+  "c": "TKP",
+  "q": "Menjelang jam pulang atasan memberi tugas mendadak yang harus selesai hari ini, padahal Anda ada janji pribadi. Sikap Anda...",
+  "o": [
+   [
+    "Menyelesaikan tugas lebih dulu dan memberi kabar kepada pihak yang sudah berjanji dengan Anda",
+    5
+   ],
+   [
+    "Mengerjakan bagian terpenting dan meminta izin menyelesaikan sisanya besok pagi",
+    4
+   ],
+   [
+    "Meminta rekan lain mengerjakannya",
+    2
+   ],
+   [
+    "Menolak karena sudah lewat jam kerja",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Rekan satu tim sering terlambat sehingga pekerjaan tim terhambat. Sikap Anda...",
+  "o": [
+   [
+    "Menegur secara pribadi dan menanyakan kendalanya",
+    5
+   ],
+   [
+    "Melaporkan kepada atasan tanpa berbicara dengannya",
+    3
+   ],
+   [
+    "Mengerjakan bagiannya diam-diam",
+    2
+   ],
+   [
+    "Membiarkan agar tidak ada konflik",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Seorang warga marah karena antrean layanan sangat lama. Sikap Anda...",
+  "o": [
+   [
+    "Mendengarkan, meminta maaf, menjelaskan proses, lalu membantu mempercepat layanan",
+    5
+   ],
+   [
+    "Menjelaskan aturan antrean dengan tegas",
+    3
+   ],
+   [
+    "Meminta warga menunggu tanpa penjelasan",
+    2
+   ],
+   [
+    "Menghindar sampai warga tenang",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menemukan kesalahan data pada laporan yang sudah ditandatangani atasan. Sikap Anda...",
+  "o": [
+   [
+    "Segera menyampaikan kepada atasan beserta usulan perbaikannya",
+    5
+   ],
+   [
+    "Memberi tahu rekan senior dan menunggu arahan",
+    3
+   ],
+   [
+    "Memperbaikinya diam-diam tanpa memberi tahu siapa pun",
+    2
+   ],
+   [
+    "Menunggu sampai ada yang menyadarinya",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Aplikasi baru wajib digunakan di kantor Anda, padahal Anda belum terbiasa dengan teknologi. Sikap Anda...",
+  "o": [
+   [
+    "Mengikuti pelatihan, berlatih mandiri, dan bertanya kepada rekan yang lebih paham",
+    5
+   ],
+   [
+    "Menggunakannya sebatas yang diperlukan saja",
+    3
+   ],
+   [
+    "Meminta rekan mengerjakan bagian yang menggunakan aplikasi",
+    2
+   ],
+   [
+    "Tetap memakai cara lama",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda ditawari uang terima kasih oleh warga yang urusannya Anda layani dengan cepat. Sikap Anda...",
+  "o": [
+   [
+    "Menolak dengan sopan dan menjelaskan bahwa layanan ini gratis dan sudah menjadi tugas",
+    5
+   ],
+   [
+    "Menolak dan melaporkan kepada atasan",
+    5
+   ],
+   [
+    "Menerima lalu menyumbangkannya ke kotak amal kantor",
+    2
+   ],
+   [
+    "Menerima karena diberikan dengan ikhlas",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Atasan meminta Anda memanipulasi angka laporan agar target tampak tercapai. Sikap Anda...",
+  "o": [
+   [
+    "Menolak dengan sopan, menjelaskan risikonya, dan menyajikan data apa adanya",
+    5
+   ],
+   [
+    "Menyampaikan keberatan dan mengusulkan perbaikan strategi untuk mencapai target",
+    4
+   ],
+   [
+    "Menuruti karena itu perintah atasan",
+    2
+   ],
+   [
+    "Menuruti tetapi menyimpan bukti untuk berjaga-jaga",
+    3
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Dalam rapat, pendapat Anda ditolak oleh mayoritas tim. Sikap Anda...",
+  "o": [
+   [
+    "Menerima keputusan tim dan tetap berkontribusi sepenuhnya",
+    5
+   ],
+   [
+    "Mengajukan data tambahan di forum lain secara santun",
+    4
+   ],
+   [
+    "Diam dan tidak ikut mengerjakan hasil rapat",
+    1
+   ],
+   [
+    "Menyindir hasil rapat di belakang",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta mengerjakan tugas di luar keahlian Anda yang belum pernah Anda lakukan. Sikap Anda...",
+  "o": [
+   [
+    "Menerima, mempelajarinya, dan meminta bimbingan dari yang berpengalaman",
+    5
+   ],
+   [
+    "Menerima dan mengerjakan seadanya",
+    3
+   ],
+   [
+    "Menolak karena bukan bidang Anda",
+    2
+   ],
+   [
+    "Mengalihkan ke rekan tanpa memberi tahu atasan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Dua rekan Anda berselisih dan suasana kerja jadi tegang. Sikap Anda...",
+  "o": [
+   [
+    "Menengahi dengan mempertemukan keduanya secara tenang untuk mencari solusi",
+    5
+   ],
+   [
+    "Menyarankan mereka menyelesaikan masalah secara dewasa",
+    4
+   ],
+   [
+    "Memilih berpihak pada rekan yang lebih dekat",
+    2
+   ],
+   [
+    "Tidak peduli karena bukan urusan Anda",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menemukan rekan memakai fasilitas kantor untuk kepentingan pribadi. Sikap Anda...",
+  "o": [
+   [
+    "Mengingatkan secara langsung dan, bila berulang, melaporkan sesuai prosedur",
+    5
+   ],
+   [
+    "Mengingatkan sekali saja lalu membiarkannya",
+    3
+   ],
+   [
+    "Ikut memakai fasilitas tersebut",
+    1
+   ],
+   [
+    "Menyebarkan hal tersebut ke rekan-rekan lain",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Seorang pengguna layanan tidak paham alur pendaftaran dan bertanya berulang kali. Sikap Anda...",
+  "o": [
+   [
+    "Menjelaskan kembali dengan sabar dan menggunakan bahasa yang mudah dipahami",
+    5
+   ],
+   [
+    "Memberinya brosur alur pendaftaran",
+    3
+   ],
+   [
+    "Meminta ia bertanya kepada orang lain",
+    2
+   ],
+   [
+    "Menunjukkan sikap kesal",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Sistem layanan online kantor Anda sedang gangguan sementara banyak warga menunggu. Sikap Anda...",
+  "o": [
+   [
+    "Menginformasikan gangguan, melayani manual bila memungkinkan, dan melaporkan ke tim teknis",
+    5
+   ],
+   [
+    "Melaporkan ke tim teknis dan meminta warga kembali besok",
+    3
+   ],
+   [
+    "Menunggu sistem pulih tanpa memberi penjelasan",
+    2
+   ],
+   [
+    "Menutup loket sementara",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda ditempatkan di daerah dengan budaya dan bahasa yang berbeda dari daerah asal Anda. Sikap Anda...",
+  "o": [
+   [
+    "Mempelajari budaya setempat dan beradaptasi dengan lingkungan kerja",
+    5
+   ],
+   [
+    "Bergaul terutama dengan sesama perantau",
+    3
+   ],
+   [
+    "Menunggu dimutasi ke daerah asal",
+    2
+   ],
+   [
+    "Mengeluh bahwa budaya setempat tidak cocok",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Rekan Anda menyebarkan berita yang belum jelas kebenarannya di grup kantor. Sikap Anda...",
+  "o": [
+   [
+    "Mengingatkan untuk memeriksa kebenarannya dan mengajak berbagi informasi dari sumber resmi",
+    5
+   ],
+   [
+    "Memeriksa sendiri tanpa menyampaikan kepada grup",
+    3
+   ],
+   [
+    "Diam saja",
+    2
+   ],
+   [
+    "Ikut menyebarkannya",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda memiliki ide untuk meningkatkan efisiensi pekerjaan, tetapi belum ada yang melakukannya. Sikap Anda...",
+  "o": [
+   [
+    "Menyusun usulan dan mengajukannya kepada atasan dengan data pendukung",
+    5
+   ],
+   [
+    "Mencoba sendiri dahulu dalam skala kecil lalu melaporkan hasilnya",
+    4
+   ],
+   [
+    "Menyimpan ide karena takut ditolak",
+    2
+   ],
+   [
+    "Menunggu ada yang memulai",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menerima kritik keras dari atasan terhadap hasil kerja Anda. Sikap Anda...",
+  "o": [
+   [
+    "Mendengarkan, mengevaluasi diri, dan segera memperbaiki pekerjaan",
+    5
+   ],
+   [
+    "Meminta penjelasan detail agar bisa memperbaiki",
+    4
+   ],
+   [
+    "Merasa tersinggung dan mengurangi semangat kerja",
+    1
+   ],
+   [
+    "Membela diri dan menyalahkan keadaan",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Beban kerja Anda sedang sangat berat sementara rekan di sebelah Anda lebih santai. Sikap Anda...",
+  "o": [
+   [
+    "Membicarakan pembagian tugas dengan atasan dan rekan secara baik-baik",
+    5
+   ],
+   [
+    "Meminta bantuan rekan secara langsung",
+    4
+   ],
+   [
+    "Menyelesaikan semuanya sendiri sambil mengeluh",
+    2
+   ],
+   [
+    "Menunda sebagian pekerjaan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta membuat laporan yang batas waktunya sama dengan tugas lain yang juga mendesak. Sikap Anda...",
+  "o": [
+   [
+    "Menyusun prioritas, mengerjakan yang paling mendesak, dan berkomunikasi dengan atasan bila perlu",
+    5
+   ],
+   [
+    "Mengerjakan keduanya sekaligus tanpa jadwal",
+    3
+   ],
+   [
+    "Mengerjakan yang paling mudah dulu",
+    2
+   ],
+   [
+    "Mengabaikan salah satunya",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Seorang rekan baru kesulitan beradaptasi dengan pekerjaan kantor. Sikap Anda...",
+  "o": [
+   [
+    "Membimbingnya dan memperkenalkannya kepada tim",
+    5
+   ],
+   [
+    "Memberikan panduan tertulis kepadanya",
+    4
+   ],
+   [
+    "Menunggu ia bertanya terlebih dahulu",
+    3
+   ],
+   [
+    "Membiarkan ia belajar sendiri",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda mengetahui ada pegawai yang meminta pungutan liar kepada warga. Sikap Anda...",
+  "o": [
+   [
+    "Mengumpulkan bukti dan melaporkan melalui saluran pengaduan resmi",
+    5
+   ],
+   [
+    "Menegur pegawai tersebut secara langsung",
+    3
+   ],
+   [
+    "Menceritakan kepada rekan-rekan",
+    2
+   ],
+   [
+    "Mengabaikannya karena takut berurusan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Hasil kerja tim Anda dipuji atasan, padahal sebagian besar dikerjakan oleh satu rekan. Sikap Anda...",
+  "o": [
+   [
+    "Menyampaikan bahwa keberhasilan itu hasil kerja bersama dan menyebut kontribusi rekan",
+    5
+   ],
+   [
+    "Berterima kasih dan tidak menambahkan apa pun",
+    3
+   ],
+   [
+    "Membiarkan atasan mengira itu hasil kerja Anda",
+    1
+   ],
+   [
+    "Menyindir rekan yang kurang berkontribusi",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta mewakili kantor berbicara di forum publik, padahal Anda gugup. Sikap Anda...",
+  "o": [
+   [
+    "Menerima, mempersiapkan materi dengan baik, dan berlatih sebelumnya",
+    5
+   ],
+   [
+    "Menerima dan meminta rekan berpengalaman menemani",
+    4
+   ],
+   [
+    "Meminta orang lain menggantikan",
+    2
+   ],
+   [
+    "Menolak karena takut mempermalukan kantor",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Warga mengajukan permohonan yang persyaratannya belum lengkap. Sikap Anda...",
+  "o": [
+   [
+    "Menjelaskan kekurangannya dengan jelas dan membantu melengkapinya",
+    5
+   ],
+   [
+    "Mengembalikan berkas disertai daftar persyaratan",
+    4
+   ],
+   [
+    "Menolak berkas tanpa penjelasan",
+    1
+   ],
+   [
+    "Menerima berkas begitu saja agar cepat",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Terjadi kesalahan prosedur yang Anda lakukan sehingga layanan kepada warga tertunda. Sikap Anda...",
+  "o": [
+   [
+    "Mengakui kesalahan, meminta maaf, dan segera memperbaiki serta memberi tahu atasan",
+    5
+   ],
+   [
+    "Memperbaiki segera tanpa memberi tahu atasan",
+    3
+   ],
+   [
+    "Menyalahkan sistem",
+    2
+   ],
+   [
+    "Menyembunyikan kesalahan tersebut",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Kantor Anda mengadakan kegiatan bakti sosial di akhir pekan. Sikap Anda...",
+  "o": [
+   [
+    "Ikut serta dan mengajak rekan lain bergabung",
+    5
+   ],
+   [
+    "Ikut serta bila tidak ada urusan lain",
+    3
+   ],
+   [
+    "Tidak ikut karena itu waktu pribadi",
+    2
+   ],
+   [
+    "Mengejek kegiatan tersebut",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta atasan menggantikan rekan yang sakit mendadak dan harus menunda kegiatan Anda sendiri. Sikap Anda...",
+  "o": [
+   [
+    "Bersedia menggantikan dan mengatur ulang rencana Anda",
+    5
+   ],
+   [
+    "Bersedia setelah menyelesaikan urusan pribadi terlebih dahulu",
+    3
+   ],
+   [
+    "Meminta imbalan tambahan",
+    2
+   ],
+   [
+    "Menolak karena itu bukan tugas Anda",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menemukan berkas penting rekan tertinggal di meja saat ia cuti. Sikap Anda...",
+  "o": [
+   [
+    "Mengamankan berkas tersebut dan memberi tahu rekan atau atasan",
+    5
+   ],
+   [
+    "Menyimpannya di laci Anda",
+    4
+   ],
+   [
+    "Membiarkannya di meja",
+    2
+   ],
+   [
+    "Membaca isinya karena penasaran",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda ditegur karena berpakaian tidak sesuai ketentuan kantor. Sikap Anda...",
+  "o": [
+   [
+    "Meminta maaf dan segera menyesuaikan pakaian sesuai aturan",
+    5
+   ],
+   [
+    "Menyesuaikan di hari berikutnya",
+    4
+   ],
+   [
+    "Mengatakan bahwa aturan itu tidak penting",
+    1
+   ],
+   [
+    "Mengabaikan teguran",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda mendapat tugas yang tidak jelas instruksinya dari atasan. Sikap Anda...",
+  "o": [
+   [
+    "Menanyakan kembali untuk memastikan tujuan dan hasil yang diharapkan",
+    5
+   ],
+   [
+    "Mengerjakan berdasarkan asumsi sendiri",
+    2
+   ],
+   [
+    "Menanyakan kepada rekan lalu mengerjakan",
+    4
+   ],
+   [
+    "Menunda sampai atasan menanyakan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Dalam kerja kelompok, seorang anggota tidak mengerjakan bagiannya. Sikap Anda...",
+  "o": [
+   [
+    "Mengingatkannya dan menawarkan bantuan bila ia mengalami kesulitan",
+    5
+   ],
+   [
+    "Membagi ulang tugasnya kepada anggota lain",
+    3
+   ],
+   [
+    "Melaporkan kepada atasan tanpa berbicara dengannya",
+    2
+   ],
+   [
+    "Mengerjakan semuanya sendiri tanpa memberi tahu siapa pun",
+    3
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menemukan celah keamanan pada data pribadi warga yang disimpan kantor. Sikap Anda...",
+  "o": [
+   [
+    "Segera melaporkannya kepada pihak berwenang agar segera ditutup",
+    5
+   ],
+   [
+    "Memperbaikinya sendiri bila mampu lalu melaporkan",
+    4
+   ],
+   [
+    "Mengabaikannya karena bukan tugas Anda",
+    1
+   ],
+   [
+    "Memberi tahu teman agar lebih berhati-hati",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta berbagi dokumen internal kantor kepada kerabat yang membutuhkannya. Sikap Anda...",
+  "o": [
+   [
+    "Menolak dengan sopan dan menjelaskan bahwa dokumen itu rahasia",
+    5
+   ],
+   [
+    "Menyarankan kerabat mengajukan permohonan informasi resmi",
+    5
+   ],
+   [
+    "Memberikannya sebagian saja",
+    2
+   ],
+   [
+    "Memberikannya karena kerabat sendiri",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Kantor Anda memberlakukan jam kerja baru yang lebih panjang. Sikap Anda...",
+  "o": [
+   [
+    "Menerima dan menyesuaikan jadwal pribadi agar tetap produktif",
+    5
+   ],
+   [
+    "Menerima sambil menyampaikan masukan melalui jalur resmi",
+    4
+   ],
+   [
+    "Mengikuti tetapi sambil mengeluh",
+    2
+   ],
+   [
+    "Datang sesuai jam lama",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Rekan kerja Anda berbeda agama dan sedang menjalankan ibadah ketika Anda membutuhkan bantuannya. Sikap Anda...",
+  "o": [
+   [
+    "Menunggu ia selesai beribadah lalu meminta bantuannya",
+    5
+   ],
+   [
+    "Meminta bantuan rekan lain dulu",
+    4
+   ],
+   [
+    "Memanggilnya agar segera membantu",
+    1
+   ],
+   [
+    "Mengeluh karena menghambat pekerjaan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda ditugaskan memimpin tim yang anggotanya lebih senior. Sikap Anda...",
+  "o": [
+   [
+    "Menghargai pengalaman mereka dan mengajak berdiskusi dalam mengambil keputusan",
+    5
+   ],
+   [
+    "Memberikan instruksi tegas agar dihormati",
+    3
+   ],
+   [
+    "Menyerahkan semua keputusan kepada senior",
+    2
+   ],
+   [
+    "Menolak jabatan tersebut",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Aturan baru dari pimpinan menurut Anda kurang efektif. Sikap Anda...",
+  "o": [
+   [
+    "Menjalankannya dan menyampaikan masukan melalui forum resmi dengan data",
+    5
+   ],
+   [
+    "Menjalankannya sambil mencatat kendalanya",
+    4
+   ],
+   [
+    "Tidak menjalankannya",
+    1
+   ],
+   [
+    "Mengkritiknya di media sosial",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda mengetahui akan ada pemeriksaan mendadak dari inspektorat. Sikap Anda...",
+  "o": [
+   [
+    "Memastikan dokumen kerja tertata dan siap diperiksa sebagaimana mestinya",
+    5
+   ],
+   [
+    "Menyiapkan dokumen penting saja",
+    3
+   ],
+   [
+    "Meminta rekan menyembunyikan dokumen bermasalah",
+    1
+   ],
+   [
+    "Tidak melakukan persiapan",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Rekan Anda meminta bantuan menyelesaikan pekerjaannya, tetapi Anda sendiri masih memiliki tugas. Sikap Anda...",
+  "o": [
+   [
+    "Menyelesaikan tugas sendiri lebih dulu lalu membantu bila waktu memungkinkan",
+    5
+   ],
+   [
+    "Membantu sebagian dan menjelaskan keterbatasan waktu",
+    4
+   ],
+   [
+    "Menolak tanpa penjelasan",
+    2
+   ],
+   [
+    "Membantu sampai tugas Anda terbengkalai",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menerima pengaduan warga tentang layanan yang bukan wewenang kantor Anda. Sikap Anda...",
+  "o": [
+   [
+    "Menjelaskan bahwa itu bukan wewenang kantor Anda dan mengarahkan ke instansi yang tepat",
+    5
+   ],
+   [
+    "Meminta warga bertanya sendiri ke instansi lain",
+    2
+   ],
+   [
+    "Mencatat dan meneruskannya ke instansi terkait",
+    4
+   ],
+   [
+    "Mengabaikan pengaduan tersebut",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Di kantor, ada rekan yang sering membuat lelucon yang menyinggung suku tertentu. Sikap Anda...",
+  "o": [
+   [
+    "Menegurnya dengan baik dan mengingatkan bahwa hal itu tidak pantas",
+    5
+   ],
+   [
+    "Menghindar dari percakapan tersebut",
+    3
+   ],
+   [
+    "Ikut tertawa agar tidak canggung",
+    1
+   ],
+   [
+    "Membiarkannya",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Atasan Anda mengubah target kerja secara mendadak. Sikap Anda...",
+  "o": [
+   [
+    "Menyesuaikan rencana kerja dan berkoordinasi dengan tim untuk mencapai target baru",
+    5
+   ],
+   [
+    "Menanyakan alasan perubahan lalu menyesuaikan",
+    4
+   ],
+   [
+    "Mengeluh dan mengerjakan seadanya",
+    2
+   ],
+   [
+    "Tetap memakai target lama",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diberi kesempatan mengikuti pelatihan pengembangan kompetensi di luar jam kerja. Sikap Anda...",
+  "o": [
+   [
+    "Mengikutinya dengan sungguh-sungguh dan menerapkan hasilnya pada pekerjaan",
+    5
+   ],
+   [
+    "Mengikutinya untuk memenuhi kewajiban",
+    3
+   ],
+   [
+    "Menolak karena mengganggu waktu istirahat",
+    2
+   ],
+   [
+    "Mengalihkan kesempatan kepada orang lain tanpa alasan jelas",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda mendengar rumor negatif tentang rekan kerja Anda. Sikap Anda...",
+  "o": [
+   [
+    "Tidak ikut menyebarkan dan memastikan kebenarannya secara langsung bila perlu",
+    5
+   ],
+   [
+    "Tidak mempercayainya begitu saja",
+    4
+   ],
+   [
+    "Membicarakannya dengan rekan lain",
+    1
+   ],
+   [
+    "Ikut menyebarkannya",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda ditugaskan melayani warga penyandang disabilitas. Sikap Anda...",
+  "o": [
+   [
+    "Memberikan layanan yang ramah dan menyesuaikan kebutuhan mereka",
+    5
+   ],
+   [
+    "Memberikan layanan sesuai prosedur umum",
+    3
+   ],
+   [
+    "Meminta mereka diwakili orang lain",
+    2
+   ],
+   [
+    "Memprioritaskan pelayanan lain terlebih dahulu",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menemukan bahwa mengikuti prosedur baku akan membuat layanan lambat, padahal ada kasus mendesak. Sikap Anda...",
+  "o": [
+   [
+    "Berkonsultasi dengan atasan untuk mencari solusi yang tetap sesuai aturan",
+    5
+   ],
+   [
+    "Menjalankan prosedur namun mengupayakan percepatan di dalam aturan",
+    4
+   ],
+   [
+    "Melewati prosedur demi kecepatan",
+    1
+   ],
+   [
+    "Menunda kasus tersebut",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda mendapati rekan sering pulang lebih awal tanpa izin. Sikap Anda...",
+  "o": [
+   [
+    "Mengingatkannya dan menyarankan mengikuti aturan jam kerja",
+    5
+   ],
+   [
+    "Melaporkan kepada atasan bila tidak berubah",
+    4
+   ],
+   [
+    "Ikut pulang lebih awal",
+    1
+   ],
+   [
+    "Membiarkannya saja",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta pimpinan untuk menandatangani dokumen tanpa membaca isinya. Sikap Anda...",
+  "o": [
+   [
+    "Membaca dan memahami isinya terlebih dahulu sebelum menandatangani",
+    5
+   ],
+   [
+    "Meminta waktu untuk memeriksa sebentar",
+    4
+   ],
+   [
+    "Langsung menandatangani karena percaya pimpinan",
+    2
+   ],
+   [
+    "Menandatangani lalu memeriksanya belakangan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Rapat koordinasi berlangsung alot karena perbedaan pendapat yang tajam. Sikap Anda...",
+  "o": [
+   [
+    "Mengajak peserta mencari titik temu dan merangkum poin yang disepakati",
+    5
+   ],
+   [
+    "Menyampaikan pendapat dengan tenang dan menghormati yang lain",
+    4
+   ],
+   [
+    "Ikut memperkeras suara agar didengar",
+    1
+   ],
+   [
+    "Meninggalkan rapat",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda mendapat hadiah dari rekanan proyek menjelang pengumuman pemenang tender. Sikap Anda...",
+  "o": [
+   [
+    "Menolak dan melaporkan kepada atasan atau unit pengendali gratifikasi",
+    5
+   ],
+   [
+    "Menolak tanpa melapor",
+    4
+   ],
+   [
+    "Menyimpan hadiah tanpa membukanya",
+    2
+   ],
+   [
+    "Menerima karena tidak ada niat apa-apa",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta pindah ke unit lain yang kurang Anda minati. Sikap Anda...",
+  "o": [
+   [
+    "Menerima penugasan dan berusaha memberi kontribusi terbaik",
+    5
+   ],
+   [
+    "Menerima sambil menyampaikan aspirasi karier secara santun",
+    4
+   ],
+   [
+    "Menerima tetapi bekerja tanpa semangat",
+    2
+   ],
+   [
+    "Menolak dan mengajukan mutasi dengan menekan atasan",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Seorang pemohon layanan mengaku sebagai kerabat pejabat dan meminta didahulukan. Sikap Anda...",
+  "o": [
+   [
+    "Tetap melayani sesuai nomor antrean dan menjelaskan dengan sopan",
+    5
+   ],
+   [
+    "Melayaninya setelah meminta persetujuan atasan",
+    3
+   ],
+   [
+    "Mendahulukannya agar tidak ada masalah",
+    1
+   ],
+   [
+    "Menolak tanpa menjelaskan",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda melihat rekan kesulitan mengoperasikan aplikasi yang Anda kuasai. Sikap Anda...",
+  "o": [
+   [
+    "Menawarkan diri membantu dan mengajarinya hingga paham",
+    5
+   ],
+   [
+    "Membantu menyelesaikan pekerjaannya saat itu juga",
+    4
+   ],
+   [
+    "Menunggu rekan meminta bantuan",
+    3
+   ],
+   [
+    "Membiarkannya agar belajar sendiri",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Rekan Anda mengunggah informasi kantor yang bersifat internal ke media sosial. Sikap Anda...",
+  "o": [
+   [
+    "Mengingatkannya agar menghapus unggahan dan menjelaskan aturan kerahasiaan",
+    5
+   ],
+   [
+    "Melaporkan kepada atasan",
+    4
+   ],
+   [
+    "Membiarkan karena sudah terlanjur",
+    2
+   ],
+   [
+    "Membagikan ulang unggahan tersebut",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Warga menyampaikan kritik tajam terhadap layanan kantor Anda di depan umum. Sikap Anda...",
+  "o": [
+   [
+    "Menerima kritik dengan tenang, berterima kasih, dan menindaklanjuti untuk perbaikan",
+    5
+   ],
+   [
+    "Mendengarkan lalu menjelaskan kondisi yang ada",
+    4
+   ],
+   [
+    "Membantah kritik dengan emosi",
+    1
+   ],
+   [
+    "Mengabaikan kritik tersebut",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta mengikuti kerja bakti membersihkan lingkungan kantor bersama seluruh pegawai. Sikap Anda...",
+  "o": [
+   [
+    "Ikut aktif dan mengajak rekan lain",
+    5
+   ],
+   [
+    "Ikut serta tetapi hanya sebentar",
+    3
+   ],
+   [
+    "Hanya menonton",
+    2
+   ],
+   [
+    "Tidak ikut karena merasa bukan tugas ASN",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menyadari pekerjaan Anda selesai lebih cepat dari jadwal, sementara tim lain masih sibuk. Sikap Anda...",
+  "o": [
+   [
+    "Menawarkan bantuan kepada tim yang masih bekerja",
+    5
+   ],
+   [
+    "Melapor kepada atasan dan meminta tugas tambahan",
+    4
+   ],
+   [
+    "Menggunakan waktu luang untuk kepentingan pribadi",
+    1
+   ],
+   [
+    "Menyembunyikan bahwa pekerjaan sudah selesai",
+    2
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda diminta memberikan penjelasan kebijakan baru kepada masyarakat yang kurang setuju. Sikap Anda...",
+  "o": [
+   [
+    "Menjelaskan tujuan kebijakan secara santun dan membuka ruang dialog",
+    5
+   ],
+   [
+    "Menyampaikan isi aturan secara singkat",
+    3
+   ],
+   [
+    "Meminta masyarakat mengikuti saja",
+    2
+   ],
+   [
+    "Menghindari pertemuan tersebut",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Anda menemukan bahwa anggaran kegiatan yang Anda kelola tersisa dan bisa dipakai kebutuhan pribadi tanpa ketahuan. Sikap Anda...",
+  "o": [
+   [
+    "Mengembalikan sisa anggaran sesuai ketentuan dan melaporkannya secara transparan",
+    5
+   ],
+   [
+    "Menyimpannya sebagai cadangan kegiatan berikutnya sesuai persetujuan atasan",
+    4
+   ],
+   [
+    "Memakainya sedikit untuk keperluan kantor yang tidak dianggarkan",
+    2
+   ],
+   [
+    "Memakainya untuk kebutuhan pribadi",
+    1
+   ]
+  ]
+ },
+ {
+  "c": "TKP",
+  "q": "Kantor mewajibkan pegawai mengisi laporan kinerja harian, dan Anda merasa itu menyita waktu. Sikap Anda...",
+  "o": [
+   [
+    "Mengisinya dengan jujur dan tepat waktu",
+    5
+   ],
+   [
+    "Mengisinya secara ringkas tetapi akurat",
+    4
+   ],
+   [
+    "Mengisinya sekaligus di akhir bulan",
+    2
+   ],
+   [
+    "Mengisinya dengan data fiktif",
+    1
+   ]
+  ]
+ }
+]

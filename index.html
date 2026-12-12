@@ -447,7 +447,19 @@ app.addEventListener('input',function(e){
   if(e.target.id==='name')S.nameDraft=e.target.value;
   if(e.target.id==='code')S.codeDraft=e.target.value.toUpperCase();
 });
-init();
+/* ---------- Bank soal tambahan dari questions.json ---------- */
+function loadQs(){
+  return fetch('questions.json',{cache:'no-cache'}).then(function(r){
+    if(!r.ok)throw new Error('HTTP '+r.status);return r.json();
+  }).then(function(list){
+    var have={};QS.forEach(function(x){have[x.q]=1;});
+    list.forEach(function(x){
+      var ok=x&&/^(TWK|TIU|TKP)$/.test(x.c)&&x.q&&Array.isArray(x.o)&&x.o.length>=2&&(x.c==='TKP'||(x.k>=0&&x.k<x.o.length));
+      if(ok&&!have[x.q]){QS.push(x);have[x.q]=1;}
+    });
+  }).catch(function(){/* pakai soal bawaan */});
+}
+loadQs().then(init);
 })();
 </script>
 </body>
