@@ -85,6 +85,7 @@ input:focus-visible,.btn:focus-visible,.opt:focus-visible,.chip:focus-visible,su
 .opt .v{margin-left:auto;font:600 13px var(--f-mono);color:var(--muted);white-space:nowrap;padding-left:8px}
 .fb{min-height:24px;font-weight:600}
 .fb.good{color:var(--ok)} .fb.badc{color:var(--bad)} .fb.mid{color:var(--warn)}
+.mini{font-size:13px;margin-top:6px}
 .pb{border:1px solid var(--line);border-left:4px solid var(--me);border-radius:8px;padding:12px 14px;background:var(--bg);display:flex;flex-direction:column;gap:6px;font-size:15px}
 .big{font:800 110px/1 var(--f-display);text-align:center;padding:24px 0}
 .verdict{font:800 30px/1.1 var(--f-display);text-wrap:balance}
@@ -142,11 +143,16 @@ function mkQ(b,r){
   return {id:b.id,c:b.kategori,q:b.soal,o:r?shuffle(opts,r):opts,p:b.pembahasan||'',fix:!!b.kunci_dikoreksi};
 }
 function best(q){return Math.max.apply(null,q.o.map(function(x){return x.v;}));}
+var DC={n:10,t:30};
+function encSeed(n,t){return ((Math.random()*200000)|0)*10000+n*100+Math.round(t/5);}
+function decSeed(seed){var c=seed%10000;return {n:Math.max(1,Math.floor(c/100)||10),t:(c%100)*5||30};}
+function mix(n){var kp=Math.max(1,Math.round(n*0.2)),tw=Math.round(n*0.4);if(n<3){tw=n;kp=0;}return [tw,Math.max(0,n-tw-kp),kp];}
 function build(seed){
-  var r=rng(seed);
+  var r=rng(seed),cf=decSeed(seed),m=mix(cf.n);
   function pick(c,n){return shuffle(BANK.filter(function(b){return b.kategori===c;}),r).slice(0,n).map(function(b){return mkQ(b,r);});}
-  return pick('TWK',4).concat(pick('TIU',4),pick('TKP',2));
+  return pick('TWK',m[0]).concat(pick('TIU',m[1]),pick('TKP',m[2]));
 }
+function cfgTags(n,t){var m=mix(n);return '<div class="tags"><span class="tag">'+n+' SOAL</span><span class="tag">'+m[0]+' TWK</span><span class="tag">'+m[1]+' TIU</span><span class="tag">'+m[2]+' TKP</span><span class="tag">'+t+' DETIK/SOAL</span></div>';}
 function cnt(c){return BANK.filter(function(b){return c==='ALL'||b.kategori===c;}).length;}
 /* ---------- State ---------- */
 var S={uid:null,name:'',nameDraft:'',codeDraft:'',code:null,room:null,players:{},phase:'home',round:0,qs:[],idx:0,mine:null,
@@ -188,7 +194,7 @@ async function createRoom(){
   try{
     for(var t=0;t<6;t++){
       var code=genCode();
-      var r=await sb.from('rooms').insert({code:code,seed:(Math.random()*2147483647)|0,round:1});
+      var r=await sb.from('rooms').insert({code:code,seed:encSeed(DC.n,DC.t),round:1});
       if(!r.error){enter(code,name);return;}
       if(r.error.code!=='23505'){throw r.error;}
     }
@@ -237,7 +243,7 @@ async function sync(){
 function onRoom(r){
   S.room=r;
   if(r.round!==S.round){
-    S.round=r.round;S.qs=build(r.seed);S.idx=0;stopTimer();
+    S.round=r.round;var cf=decSeed(r.seed);NQ=cf.n;TIME=cf.t;DC={n:cf.n,t:cf.t};S.qs=build(r.seed);NQ=S.qs.length;S.idx=0;stopTimer();
     S.mine={name:S.name,round:r.round,ready:false,pts:0,n:0,done:false,log:[]};
     S.phase='wait';S.fb=null;push();render();
   }
@@ -258,7 +264,7 @@ function push(){
 }
 function sigNow(){
   var o=oppDoc(),oc=oppCur();
-  return JSON.stringify([S.phase,S.round,S.mine&&S.mine.ready,S.mine&&S.mine.done,o&&o.name,oc&&oc.ready,oc&&oc.done,oc&&oc.pts,oc&&oc.n,S.bf,SO.cat,SO.n,SO.timed]);
+  return JSON.stringify([DC.n,DC.t,S.rv,S.phase,S.round,S.mine&&S.mine.ready,S.mine&&S.mine.done,o&&o.name,oc&&oc.ready,oc&&oc.done,oc&&oc.pts,oc&&oc.n,S.bf,SO.cat,SO.n,SO.timed]);
 }
 function check(){
   if(!S.mine)return;
@@ -297,7 +303,7 @@ function answer(i){
   S.answered=true;stopTimer();
   var left=Math.max(0,Math.ceil((S.deadline-Date.now())/1000));
   var q=S.qs[S.idx];var v=i>=0?q.o[i].v:0;
-  var pts=v*20+(v>=4?left:0);
+  var pts=v*20+(v>=4?Math.round(left*30/TIME):0);
   S.mine.log.push([i,pts,TIME-left,v]);S.mine.pts+=pts;S.mine.n=S.idx+1;
   S.sel=i;S.fb={v:v,pts:pts,timeout:i<0};
   push();renderQuestion(true);updateProgress();
@@ -339,12 +345,12 @@ function optsHtml(q,answered,sel){
   });
   return h+'</div>';
 }
-function cardHtml(q,sel,open){
+function cardHtml(q,sel,open,osel,oname){
   var b=best(q);
   var h='<details class="rv"'+(open?' open':'')+'><summary><span class="cat">'+q.c+'</span><span>'+esc(q.q)+'</span></summary><div class="rvb"><ul class="rl">';
   q.o.forEach(function(op,i){
     var cls=op.v===b?'good':(sel===i?'bad':'');
-    h+='<li class="'+cls+'"><span class="bub">'+LET[i]+'</span><span>'+esc(op.t)+'</span>'+(q.c==='TKP'?'<span class="v">'+op.v+' poin</span>':'')+(sel===i?'<span class="you">pilihanmu</span>':'')+'</li>';
+    h+='<li class="'+cls+'"><span class="bub">'+LET[i]+'</span><span>'+esc(op.t)+'</span>'+(q.c==='TKP'?'<span class="v">'+op.v+' poin</span>':'')+(sel===i?'<span class="you">pilihanmu</span>':'')+(osel===i?'<span class="you">'+esc(oname||'lawan')+'</span>':'')+'</li>';
   });
   return h+'</ul>'+pbHtml(q)+'</div></details>';
 }
@@ -365,6 +371,7 @@ function render(){
     case 'play':app.innerHTML='<div class="card" id="qcard"></div>';renderQuestion(false);return;
     case 'finish':h=viewFinish();break;
     case 'result':h=viewResult();break;
+    case 'duel-review':h=viewDuelReview();break;
   }
   app.innerHTML=h;
   if(S.phase==='count')updateProgress();
@@ -377,7 +384,7 @@ function viewHome(){
    '<div class="row"><button class="btn primary" data-act="solo">Mulai latihan</button><button class="btn" data-act="browse">Lihat bank soal</button></div>'+
    '<p class="foot">'+BANK.length+' soal dari simulasi CPNS 2024. Kunci sudah diperiksa ulang, dan skor TKP adalah penilaian perkiraan.</p></div>'+
    '<div class="card"><h2>Duel online 1v1</h2>'+
-   '<div class="tags"><span class="tag">4 TWK</span><span class="tag">4 TIU</span><span class="tag">2 TKP</span><span class="tag">30 DETIK/SOAL</span></div>'+
+   '<div class="lbl">Jumlah soal</div>'+chipRow('dn',[['5','5'],['10','10'],['15','15'],['20','20'],['30','30']],DC.n)+'<div class="lbl">Waktu per soal</div>'+chipRow('dt',[['15','15 dtk'],['30','30 dtk'],['45','45 dtk'],['60','60 dtk'],['90','90 dtk']],DC.t)+cfgTags(DC.n,DC.t)+
    '<p class="muted">Jawaban terbaik memberi poin. Makin cepat menjawab, bonusnya makin besar.</p>'+notes+
    (S.err?'<div class="note err" role="alert">'+esc(S.err)+'</div>':'')+
    '<label for="name">Nama panggilan</label><input id="name" maxlength="16" autocomplete="nickname" value="'+esc(S.nameDraft)+'" placeholder="mis. Rina">'+
@@ -398,6 +405,7 @@ function viewSoloSetup(){
    '<button class="btn" data-act="home">Kembali</button></div>';
 }
 function soloStart(){
+  TIME=30;
   var pool=BANK.filter(function(b){return SO.cat==='ALL'||b.kategori===SO.cat;});
   var n=SO.n==='all'?pool.length:Math.min(+SO.n,pool.length);
   SO.qs=shuffle(pool,Math.random).slice(0,n).map(function(b){return mkQ(b,Math.random);});
@@ -476,7 +484,7 @@ function viewWait(){
   var opRow=o?'<div class="pl op"><b>'+esc(o.name||'Lawan')+'</b><span class="pill'+(oc&&oc.ready?' on':'')+'">'+(oc&&oc.ready?'SIAP':'BELUM')+'</span></div>'
     :'<div class="pl"><span class="muted">Menunggu lawan bergabung…</span></div>';
   return '<div class="card"><p class="muted">Kode room. Bagikan ke lawanmu.</p><div class="code" id="codeText">'+esc(S.code)+'</div>'+
-    '<button class="btn" data-act="copy">Salin kode</button>'+
+    '<button class="btn" data-act="copy">Salin kode</button>'+(S.room?cfgTags(NQ,TIME):'')+
     (S.err?'<div class="note err" role="alert">'+esc(S.err)+'</div>':'')+
     '<div class="plist">'+meRow+opRow+'</div>'+
     '<button class="btn primary" data-act="ready"'+(mine.ready||!S.mine?' disabled':'')+'>'+(mine.ready?'Menunggu lawan siap…':'Aku siap')+'</button>'+
@@ -513,6 +521,21 @@ function stat(d){
   log.forEach(function(e){if(e[3]>=5)right++;tm+=e[2];});
   return {right:right,avg:log.length?Math.round(tm/log.length*10)/10:0};
 }
+function viewDuelReview(){
+  var m=S.mine,o=oppCur()||{log:[],name:'Lawan'},all=S.rv==='all';
+  var items=[];
+  S.qs.forEach(function(q,i){var e=m.log[i]||[-1,0,0,0];if(all||e[3]<best(q))items.push([q,e,i]);});
+  var wrong=S.qs.filter(function(q,i){var e=m.log[i]||[-1,0,0,0];return e[3]<best(q);}).length;
+  var h='<div class="card"><h2>Jawaban &amp; pembahasan</h2>'+chipRow('drf',[['wrong','Yang salah ('+wrong+')'],['all','Semua ('+S.qs.length+')']],all?'all':'wrong')+
+   '<p class="muted">Hijau: jawaban terbaik. Merah: pilihanmu yang kurang tepat. Ketuk soal untuk membuka.</p><div class="list">';
+  if(!items.length)h+='<p class="muted">Semua jawabanmu tepat.</p>';
+  items.forEach(function(it){
+    var q=it[0],e=it[1],i=it[2],oe=o.log[i];
+    var note=e[0]<0?'Waktu habis, tidak menjawab':'Kamu '+e[1]+' poin';
+    h+='<div class="mini muted">Soal '+(i+1)+' · '+note+(oe?' · '+esc(o.name||'Lawan')+' '+oe[1]+' poin':'')+'</div>'+cardHtml(q,e[0],!all,oe?oe[0]:undefined,o.name);
+  });
+  return h+'</div><button class="btn" data-act="drb">Kembali ke hasil</button></div>';
+}
 function viewResult(){
   var m=S.mine,o=oppCur()||{pts:0,log:[],name:'Lawan'};
   var win=m.pts>o.pts?'me':m.pts<o.pts?'op':'tie';
@@ -529,14 +552,16 @@ function viewResult(){
    '</div>'+
    '<label>Per soal (atas: kamu, bawah: lawan)</label><div class="strip">'+strip+'</div>'+
    '<div class="legend"><span>Hijau: jawaban terbaik</span><span>Kuning: sebagian poin</span><span>Merah: kurang tepat atau waktu habis</span></div>'+
-   '<button class="btn primary" data-act="rematch">Main lagi, soal baru</button>'+
+   '<button class="btn primary" data-act="drv">Lihat jawaban &amp; pembahasan</button>'+
+   '<div class="lbl">Ronde berikutnya</div>'+chipRow('dn',[['5','5'],['10','10'],['15','15'],['20','20'],['30','30']],DC.n)+chipRow('dt',[['15','15 dtk'],['30','30 dtk'],['45','45 dtk'],['60','60 dtk'],['90','90 dtk']],DC.t)+
+   '<button class="btn" data-act="rematch">Main lagi, soal baru</button>'+
    '<button class="btn" data-act="leave">Keluar room</button></div>';
 }
 /* ---------- Aksi ---------- */
 async function rematch(){
   if(!S.room||S.room.round!==S.round)return;
   try{
-    var r=await sb.from('rooms').update({seed:(Math.random()*2147483647)|0,round:S.round+1}).eq('code',S.code).eq('round',S.round);
+    var r=await sb.from('rooms').update({seed:encSeed(DC.n,DC.t),round:S.round+1}).eq('code',S.code).eq('round',S.round);
     if(r.error)throw r.error;
     sync();
   }catch(e){fail(e);}
@@ -566,6 +591,11 @@ app.addEventListener('click',function(e){
     case 'leave':leave();break;
     case 'opt':if(S.phase==='solo-play')soloAnswer(+b.dataset.i);else answer(+b.dataset.i);break;
     case 'rematch':rematch();break;
+    case 'dn':DC.n=+v;render();break;
+    case 'dt':DC.t=+v;render();break;
+    case 'drv':S.rv='wrong';S.phase='duel-review';render();window.scrollTo(0,0);break;
+    case 'drf':S.rv=v;render();break;
+    case 'drb':S.phase='result';render();window.scrollTo(0,0);break;
     case 'solo':S.phase='solo-setup';render();break;
     case 'browse':S.phase='browse';render();break;
     case 'home':toHome();break;
